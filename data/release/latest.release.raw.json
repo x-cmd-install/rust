@@ -43,14 +43,14 @@
   "body": "<a id=\"1.100.1\"></a>\n\n- [library: fix regression where some types were not inferred as having `Iterator` impls](https://github.com/rust-lang/rust/issues/166229)\n  - This backports a change to the unstable `const` version of `Iterator`, which unintentionally caused existing code to not be seen as implementing `Iterator` when a valid implementation was present.\n",
   "reactions": {
     "url": "https://api.github.com/repos/rust-lang/rust/releases/460993504/reactions",
-    "total_count": 42,
-    "+1": 16,
+    "total_count": 56,
+    "+1": 21,
     "-1": 0,
     "laugh": 2,
-    "hooray": 9,
+    "hooray": 14,
     "confused": 0,
-    "heart": 4,
-    "rocket": 8,
+    "heart": 6,
+    "rocket": 10,
     "eyes": 3
   }
 }
