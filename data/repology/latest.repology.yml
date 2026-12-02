@@ -2,82 +2,6 @@
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.94.1
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.84.1
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.83.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.81.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rust
-  binname: rust-src
-  visiblename: rust-src
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Source code for the Rust standard library
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rust
-  binname: rustc-dev
-  visiblename: rustc-dev
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Compiler libraries for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rust
-  binname: rust-wasm
-  visiblename: rust-wasm
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: WebAssembly targets for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rust
-  binname: rust-musl
-  visiblename: rust-musl
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Musl target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
   version: 1.91.1
   origversion: null
   status: legacy
@@ -85,67 +9,12 @@
 - repo: manjaro_testing
   subrepo: extra
   srcname: rust
-  binname: rust-aarch64-musl
-  visiblename: rust-aarch64-musl
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: AArch64 Musl target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Systems programming language focused on safety, speed and concurrency
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: rust
-  binname: rust-aarch64-gnu
-  visiblename: rust-aarch64-gnu
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: AArch64 GNU target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: rust
-  binname: rustc-dev
-  visiblename: rustc-dev
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Compiler libraries for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: rust
-  binname: rust-src
-  visiblename: rust-src
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Source code for the Rust standard library
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: rust
-  binname: rust-aarch64-musl
-  visiblename: rust-aarch64-musl
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: AArch64 Musl target for Rust
+  binname: rust-wasm
+  visiblename: rust-wasm
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: WebAssembly targets for Rust
   licenses:
     - Apache-2.0 OR MIT
 - repo: gnuguix
@@ -164,17 +33,6 @@
   origversion: null
   status: legacy
   summary: Compiler for the Rust programming language
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: rust
-  binname: rust-musl
-  visiblename: rust-musl
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Musl target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
 - repo: gnuguix
   srcname: rust
   binname: rust
@@ -183,78 +41,22 @@
   origversion: null
   status: legacy
   summary: Compiler for the Rust programming language
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: amazon_2
   srcname: rust
-  binname: lib32-rust-libs
-  visiblename: lib32-rust-libs
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: 32-bit target and libraries for Rust
+  visiblename: rust
+  version: 1.85.0
+  origversion: 1.85.0-1.amzn2.0.2
+  status: legacy
+  summary: The Rust Programming Language
   licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_unstable
-  subrepo: extra
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
+- repo: amazon_2
   srcname: rust
-  binname: rust-wasm
-  visiblename: rust-wasm
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: WebAssembly targets for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: crux_37
-  subrepo: contrib
-  srcname: rust-bin
-  visiblename: rust-bin
+  visiblename: rust
   version: 1.86.0
-  origversion: null
-  status: outdated
-  summary: the Rust language, binary version
-  maintainers:
-    - jmcquah@disroot.org
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Systems programming language focused on safety, speed and concurrency
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.88.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.95.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.89.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.98.1
-  origversion: 1.98.1-1.amzn2
+  origversion: 1.86.0-1.amzn2.0.1
   status: legacy
   summary: The Rust Programming Language
   licenses:
@@ -264,8 +66,8 @@
 - repo: amazon_2
   srcname: rust
   visiblename: rust
-  version: 1.99.0
-  origversion: 1.99.0-1.amzn2
+  version: 1.86.0
+  origversion: 1.86.0-1.amzn2.0.2
   status: legacy
   summary: The Rust Programming Language
   licenses:
@@ -275,36 +77,25 @@
 - repo: amazon_2
   srcname: rust
   visiblename: rust
-  version: 1.99.1
-  origversion: 1.99.1-1.amzn2
-  status: outdated
+  version: 1.86.0
+  origversion: 1.86.0-1.amzn2.0.3
+  status: legacy
   summary: The Rust Programming Language
   licenses:
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
-- repo: arch
-  subrepo: extra
+- repo: amazon_2
   srcname: rust
-  binname: rustc-dev
-  visiblename: rustc-dev
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Compiler libraries for Rust
+  visiblename: rust
+  version: 1.86.0
+  origversion: 1.86.0-1.amzn2.0.4
+  status: legacy
+  summary: The Rust Programming Language
   licenses:
-    - Apache-2.0 OR MIT
-- repo: arch
-  subrepo: extra
-  srcname: rust
-  binname: rust-wasm
-  visiblename: rust-wasm
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: WebAssembly targets for Rust
-  licenses:
-    - Apache-2.0 OR MIT
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
 - repo: amazon_2
   srcname: rust
   visiblename: rust
@@ -352,8 +143,8 @@
 - repo: amazon_2
   srcname: rust
   visiblename: rust
-  version: 1.85.0
-  origversion: 1.85.0-1.amzn2.0.2
+  version: 1.95.0
+  origversion: 1.95.0-1.amzn2.0.2
   status: legacy
   summary: The Rust Programming Language
   licenses:
@@ -363,14 +154,129 @@
 - repo: amazon_2
   srcname: rust
   visiblename: rust
-  version: 1.95.0
-  origversion: 1.95.0-1.amzn2.0.2
+  version: 1.96.0
+  origversion: 1.96.0-1.amzn2.0.2
   status: legacy
   summary: The Rust Programming Language
   licenses:
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
+- repo: amazon_2
+  srcname: rust
+  visiblename: rust
+  version: 1.97.0
+  origversion: 1.97.0-1.amzn2.0.1
+  status: legacy
+  summary: The Rust Programming Language
+  licenses:
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: rust
+  visiblename: rust
+  version: 1.97.0
+  origversion: 1.97.0-2.amzn2
+  status: legacy
+  summary: The Rust Programming Language
+  licenses:
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: rust
+  visiblename: rust
+  version: 1.98.0
+  origversion: 1.98.0-1.amzn2
+  status: legacy
+  summary: The Rust Programming Language
+  licenses:
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: rust
+  visiblename: rust
+  version: 1.98.1
+  origversion: 1.98.1-1.amzn2
+  status: legacy
+  summary: The Rust Programming Language
+  licenses:
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: rust
+  visiblename: rust
+  version: 1.99.0
+  origversion: 1.99.0-1.amzn2
+  status: legacy
+  summary: The Rust Programming Language
+  licenses:
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: rust
+  visiblename: rust
+  version: 1.99.1
+  origversion: 1.99.1-1.amzn2
+  status: outdated
+  summary: The Rust Programming Language
+  licenses:
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.88.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.95.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.89.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gobolinux
+  srcname: Rust
+  visiblename: Rust
+  version: 1.82.0_bin
+  origversion: null
+  status: outdated
+  summary: A systems programming language
+  licenses:
+    - Apache License version 2.0
+- repo: haikuports_master
+  srcname: dev-lang/rust_bin
+  visiblename: dev-lang/rust_bin
+  version: 1.94.1
+  origversion: null
+  status: outdated
+  categories:
+    - dev-lang
+- repo: haikuports_master
+  srcname: dev-lang/rust_wasm_bin
+  visiblename: dev-lang/rust_wasm_bin
+  version: 1.94.1
+  origversion: null
+  status: outdated
+  categories:
+    - dev-lang
 - repo: aerynos
   srcname: rust
   visiblename: rust
@@ -476,28 +382,6 @@
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.96.0
-  origversion: 1.96.0-1.amzn2.0.2
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.97.0
-  origversion: 1.97.0-1.amzn2.0.1
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
 - repo: alpine_3_21
   subrepo: main
   srcname: rust
@@ -1031,6 +915,17 @@
     - alpine@ptrcnull.me
   licenses:
     - (Apache-2.0 OR MIT) AND OFL-1.1 AND GPL-3.0-or-later AND GPL-3.0-with-GCC-exception AND CC-BY-SA-3.0 LGPL-3.0
+- repo: artix
+  subrepo: world
+  srcname: rust
+  binname: lib32-rust-libs
+  visiblename: lib32-rust-libs
+  version: 1.100.0
+  origversion: 1:1.100.0-1
+  status: outdated
+  summary: 32-bit target and libraries for Rust
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: alpine_3_23
   subrepo: main
   srcname: rust
@@ -1235,19 +1130,6 @@
   origversion: 1.96.1-r0
   status: outdated
   summary: LLDB pretty printers for Rust
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_edge
-  subrepo: main
-  srcname: rust
-  binname: rust-uefi
-  visiblename: rust-uefi
-  version: 1.100.0
-  origversion: 1.100.0-r0
-  status: outdated
-  summary: UEFI targets for rust
   maintainers:
     - alpine@ptrcnull.me
   licenses:
@@ -1460,17 +1342,6 @@
     - alpine@ptrcnull.me
   licenses:
     - Apache-2.0 OR MIT
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.97.0
-  origversion: 1.97.0-2.amzn2
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
 - repo: alpine_edge
   subrepo: main
   srcname: rust
@@ -1526,6 +1397,19 @@
 - repo: alpine_edge
   subrepo: main
   srcname: rust
+  binname: rust-uefi
+  visiblename: rust-uefi
+  version: 1.100.0
+  origversion: 1.100.0-r0
+  status: outdated
+  summary: UEFI targets for rust
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_edge
+  subrepo: main
+  srcname: rust
   binname: rust-wasm
   visiblename: rust-wasm
   version: 1.100.0
@@ -1575,6 +1459,18 @@
     - alpine@ptrcnull.me
   licenses:
     - Apache-2.0 OR MIT
+- repo: aosc
+  srcname: lang-rust/rustc
+  binname: rustc
+  visiblename: rustc
+  version: 1.100.0
+  origversion: 1:1.100.0-1
+  status: outdated
+  summary: General purpose, multi-paradigm programming language (compiler and runtime)
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - devel
 - repo: alpine_edge
   subrepo: main
   srcname: rust
@@ -1588,6 +1484,13 @@
     - alpine@ptrcnull.me
   licenses:
     - Apache-2.0 OR MIT
+- repo: homebrew
+  srcname: rust
+  visiblename: rust
+  version: 1.100.1
+  origversion: null
+  status: newest
+  summary: Safe, concurrent, practical language
 - repo: alpine_edge
   subrepo: main
   srcname: rust
@@ -1601,17 +1504,6 @@
     - alpine@ptrcnull.me
   licenses:
     - Apache-2.0 OR MIT
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.98.0
-  origversion: 1.98.0-1.amzn2
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
 - repo: alt_p11
   srcname: rust
   binnames:
@@ -1662,9 +1554,9 @@
     - rustc
     - rustfmt
   visiblename: rust
-  version: 1.100.0
-  origversion: 1:1.100.0-alt1
-  status: outdated
+  version: 1.100.1
+  origversion: 1:1.100.1-alt1
+  status: newest
   summary: The Rust Programming Language
   maintainers:
     - rx1513@altlinux.org
@@ -1705,62 +1597,6 @@
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-DFS-2016)
   categories:
     - Unspecified
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.86.0
-  origversion: 1.86.0-1.amzn2.0.1
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.86.0
-  origversion: 1.86.0-1.amzn2.0.2
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.86.0
-  origversion: 1.86.0-1.amzn2.0.3
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: rust
-  visiblename: rust
-  version: 1.86.0
-  origversion: 1.86.0-1.amzn2.0.4
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
-- repo: aosc
-  srcname: lang-rust/rustc
-  binname: rustc
-  visiblename: rustc
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: General purpose, multi-paradigm programming language (compiler and runtime)
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - devel
 - repo: aosc
   srcname: runtime-optenv32/rustc+32
   binname: rustc+32
@@ -1885,6 +1721,18 @@
     - debian@fabian.gruenbichler.email
     - infinity0@debian.org
     - sylvestre@debian.org
+- repo: aur
+  srcname: rust-git
+  binname: rust-src-git
+  visiblename: rust-src-git
+  version: 1.96.0.r1.g0312931
+  origversion: 1:1.96.0.r1.g0312931-1
+  status: rolling
+  summary: Source code for the Rust standard library (GIT VERSION)
+  maintainers:
+    - kaolinite7@aur
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: apertis_v2027
   subrepo: v2027dev1/development
   srcname: rustc
@@ -1917,115 +1765,16 @@
 - repo: arch
   subrepo: extra
   srcname: rust
-  binname: rust-src
-  visiblename: rust-src
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Source code for the Rust standard library
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch
-  subrepo: extra
-  srcname: rust
   binname: rust-musl
   visiblename: rust-musl
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
   summary: Musl target for Rust
   licenses:
     - Apache-2.0 OR MIT
 - repo: arch
   subrepo: extra
-  srcname: rust
-  binname: rust-aarch64-gnu
-  visiblename: rust-aarch64-gnu
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: AArch64 GNU target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch
-  subrepo: extra
-  srcname: rust
-  binname: rust-aarch64-musl
-  visiblename: rust-aarch64-musl
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: AArch64 Musl target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch
-  subrepo: extra
-  srcname: rust
-  binname: lib32-rust-libs
-  visiblename: lib32-rust-libs
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: 32-bit target and libraries for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch
-  subrepo: extra
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Systems programming language focused on safety, speed and concurrency
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch_testing
-  subrepo: extra-testing
-  srcname: rust
-  binname: rust-src
-  visiblename: rust-src
-  version: 1.100.1
-  origversion: 1:1.100.1-1
-  status: newest
-  summary: Source code for the Rust standard library
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch_testing
-  subrepo: extra-testing
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.100.1
-  origversion: 1:1.100.1-1
-  status: newest
-  summary: Systems programming language focused on safety, speed and concurrency
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch_testing
-  subrepo: extra-testing
-  srcname: rust
-  binname: rustc-dev
-  visiblename: rustc-dev
-  version: 1.100.1
-  origversion: 1:1.100.1-1
-  status: newest
-  summary: Compiler libraries for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch_testing
-  subrepo: extra-testing
-  srcname: rust
-  binname: rust-aarch64-musl
-  visiblename: rust-aarch64-musl
-  version: 1.100.1
-  origversion: 1:1.100.1-1
-  status: newest
-  summary: AArch64 Musl target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: arch_testing
-  subrepo: extra-testing
   srcname: rust
   binname: rust-wasm
   visiblename: rust-wasm
@@ -2035,19 +1784,41 @@
   summary: WebAssembly targets for Rust
   licenses:
     - Apache-2.0 OR MIT
-- repo: arch_testing
-  subrepo: extra-testing
+- repo: arch
+  subrepo: extra
   srcname: rust
-  binname: rust-aarch64-gnu
-  visiblename: rust-aarch64-gnu
+  binname: rustc-dev
+  visiblename: rustc-dev
   version: 1.100.1
   origversion: 1:1.100.1-1
   status: newest
-  summary: AArch64 GNU target for Rust
+  summary: Compiler libraries for Rust
   licenses:
     - Apache-2.0 OR MIT
-- repo: arch_testing
-  subrepo: extra-testing
+- repo: arch
+  subrepo: extra
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Systems programming language focused on safety, speed and concurrency
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: arch
+  subrepo: extra
+  srcname: rust
+  binname: rust-src
+  visiblename: rust-src
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Source code for the Rust standard library
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: arch
+  subrepo: extra
   srcname: rust
   binname: lib32-rust-libs
   visiblename: lib32-rust-libs
@@ -2057,15 +1828,26 @@
   summary: 32-bit target and libraries for Rust
   licenses:
     - Apache-2.0 OR MIT
-- repo: arch_testing
-  subrepo: extra-testing
+- repo: arch
+  subrepo: extra
   srcname: rust
-  binname: rust-musl
-  visiblename: rust-musl
+  binname: rust-aarch64-gnu
+  visiblename: rust-aarch64-gnu
   version: 1.100.1
   origversion: 1:1.100.1-1
   status: newest
-  summary: Musl target for Rust
+  summary: AArch64 GNU target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: arch
+  subrepo: extra
+  srcname: rust
+  binname: rust-aarch64-musl
+  visiblename: rust-aarch64-musl
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: AArch64 Musl target for Rust
   licenses:
     - Apache-2.0 OR MIT
 - repo: aur
@@ -2116,18 +1898,16 @@
     - kaolinite7@aur
   licenses:
     - Apache-2.0 OR MIT
-- repo: aur
-  srcname: rust-git
-  binname: rust-src-git
-  visiblename: rust-src-git
-  version: 1.96.0.r1.g0312931
-  origversion: 1:1.96.0.r1.g0312931-1
-  status: rolling
-  summary: Source code for the Rust standard library (GIT VERSION)
+- repo: crux_38
+  subrepo: contrib
+  srcname: rust-bin
+  visiblename: rust-bin
+  version: 1.100.0
+  origversion: null
+  status: outdated
+  summary: the Rust language, binary version
   maintainers:
-    - kaolinite7@aur
-  licenses:
-    - Apache-2.0 OR MIT
+    - jmcquah@disroot.org
 - repo: aur
   srcname: rust-git
   binname: rust-wasm-git
@@ -2277,15 +2057,92 @@
   summary: AArch64 GNU target for Rust
   licenses:
     - Apache-2.0 OR MIT
-- repo: artix
-  subrepo: world
+- repo: artix_testing
+  subrepo: world-gremlins
+  srcname: rust
+  binname: rust-wasm
+  visiblename: rust-wasm
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: WebAssembly targets for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: artix_testing
+  subrepo: world-gremlins
+  srcname: rust
+  binname: rust-musl
+  visiblename: rust-musl
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Musl target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: artix_testing
+  subrepo: world-gremlins
+  srcname: rust
+  binname: rustc-dev
+  visiblename: rustc-dev
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Compiler libraries for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: artix_testing
+  subrepo: world-gremlins
+  srcname: rust
+  binname: rust-src
+  visiblename: rust-src
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Source code for the Rust standard library
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: artix_testing
+  subrepo: world-gremlins
+  srcname: rust
+  binname: rust-aarch64-gnu
+  visiblename: rust-aarch64-gnu
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: AArch64 GNU target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: artix_testing
+  subrepo: world-gremlins
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Systems programming language focused on safety, speed and concurrency
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: artix_testing
+  subrepo: world-gremlins
   srcname: rust
   binname: lib32-rust-libs
   visiblename: lib32-rust-libs
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
   summary: 32-bit target and libraries for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: artix_testing
+  subrepo: world-gremlins
+  srcname: rust
+  binname: rust-aarch64-musl
+  visiblename: rust-aarch64-musl
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: AArch64 Musl target for Rust
   licenses:
     - Apache-2.0 OR MIT
 - repo: baulk
@@ -2296,6 +2153,13 @@
   origversion: null
   status: outdated
   summary: A language empowering everyone to build reliable and efficient software. (MSVC toolchain)
+- repo: homebrew
+  srcname: rust-wasm
+  visiblename: rust-wasm
+  version: 1.100.1
+  origversion: null
+  status: newest
+  summary: Rust standard library and sysroot for WebAssembly targets
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: rust
@@ -2315,9 +2179,9 @@
     - rust-debuginfo
     - rust-debugsource
   visiblename: rust
-  version: 1.96.0
-  origversion: 1.96.0-1.el9
-  status: legacy
+  version: 1.100.0
+  origversion: 1.100.0-1.el9
+  status: outdated
   summary: The Rust Programming Language
   maintainers:
     - builder@centos.org
@@ -2433,7 +2297,7 @@
   visiblename: rust
   version: 1.99.1
   origversion: 1.99.1-1.el9
-  status: outdated
+  status: legacy
   summary: The Rust Programming Language
   maintainers:
     - builder@centos.org
@@ -2441,26 +2305,6 @@
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
-- repo: crux_37
-  subrepo: opt
-  srcname: rust
-  visiblename: rust
-  version: 1.87.0
-  origversion: null
-  status: outdated
-  summary: The Rust language with Cargo included.
-  maintainers:
-    - core-ports@crux.nu
-- repo: crux_37
-  subrepo: contrib
-  srcname: rust-wasm
-  visiblename: rust-wasm
-  version: 1.87.0
-  origversion: null
-  status: outdated
-  summary: The Rust language for WebAssembly
-  maintainers:
-    - tbier@posteo.de
 - repo: centos_stream_10
   subrepo: AppStream
   srcname: rust
@@ -2482,12 +2326,10 @@
     - rust-debuginfo
     - rust-debugsource
   visiblename: rust
-  version: 1.96.0
-  origversion: 1.96.0-1.el10
-  status: legacy
+  version: 1.100.0
+  origversion: 1.100.0-1.el10
+  status: outdated
   summary: The Rust Programming Language
-  maintainers:
-    - builder@centos.org
   licenses:
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
@@ -2585,6 +2427,13 @@
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
+- repo: homebrew
+  srcname: rust
+  visiblename: rust
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Safe, concurrent, practical language
 - repo: centos_stream_10
   subrepo: AppStream
   srcname: rust
@@ -2608,7 +2457,7 @@
   visiblename: rust
   version: 1.99.1
   origversion: 1.99.1-1.el10
-  status: outdated
+  status: legacy
   summary: The Rust Programming Language
   licenses:
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
@@ -2752,12 +2601,42 @@
 - repo: chromebrew
   srcname: rust
   visiblename: rust
-  version: 1.100.0
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Rust is a systems programming language that runs blazingly fast, prevents segfaults, and guarantees thread safety.
   licenses:
     - Apache-2.0 and MIT
+- repo: crux_37
+  subrepo: opt
+  srcname: rust
+  visiblename: rust
+  version: 1.87.0
+  origversion: null
+  status: outdated
+  summary: The Rust language with Cargo included.
+  maintainers:
+    - core-ports@crux.nu
+- repo: crux_37
+  subrepo: contrib
+  srcname: rust-wasm
+  visiblename: rust-wasm
+  version: 1.87.0
+  origversion: null
+  status: outdated
+  summary: The Rust language for WebAssembly
+  maintainers:
+    - tbier@posteo.de
+- repo: crux_37
+  subrepo: contrib
+  srcname: rust-bin
+  visiblename: rust-bin
+  version: 1.86.0
+  origversion: null
+  status: outdated
+  summary: the Rust language, binary version
+  maintainers:
+    - jmcquah@disroot.org
 - repo: crux_38
   subrepo: opt
   srcname: rust
@@ -2778,16 +2657,6 @@
   summary: The Rust language for WebAssembly
   maintainers:
     - tbier@posteo.de
-- repo: crux_38
-  subrepo: contrib
-  srcname: rust-bin
-  visiblename: rust-bin
-  version: 1.100.0
-  origversion: null
-  status: outdated
-  summary: the Rust language, binary version
-  maintainers:
-    - jmcquah@disroot.org
 - repo: cygwin
   srcname: rust
   binname: cargo
@@ -2986,42 +2855,6 @@
   categories:
     - devel
 - repo: debian_12
-  subrepo: bookworm/main
-  srcname: rustc-web
-  binnames:
-    - rustc-web
-    - libstd-rust-web-1.85
-    - libstd-rust-web-dev
-    - libstd-rust-web-dev-windows
-    - rust-web-gdb
-    - rust-web-lldb
-    - rust-web-doc
-    - rust-web-src
-    - rust-web-clippy
-    - rustfmt-web
-    - rust-web-analyzer
-    - cargo-web
-    - cargo-web-doc
-  visiblename: rustc-web
-  version: 1.85.0
-  origversion: 1.85.0+dfsg3-1~deb12u3
-  status: legacy
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - misc
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.87.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: debian_12
   subrepo: bookworm-security/main
   srcname: rustc-web
   binnames:
@@ -3043,6 +2876,45 @@
   version: 1.96.0
   origversion: 1.96.0+dfsg1-1~deb12u2
   status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - misc
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: rust
+  binname: rust-wasm
+  visiblename: rust-wasm
+  version: 1.100.0
+  origversion: 1:1.100.0-1
+  status: outdated
+  summary: WebAssembly targets for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: rustc-web
+  binnames:
+    - rustc-web
+    - libstd-rust-web-1.85
+    - libstd-rust-web-dev
+    - libstd-rust-web-dev-windows
+    - rust-web-gdb
+    - rust-web-lldb
+    - rust-web-doc
+    - rust-web-src
+    - rust-web-clippy
+    - rustfmt-web
+    - rust-web-analyzer
+    - cargo-web
+    - cargo-web-doc
+  visiblename: rustc-web
+  version: 1.85.0
+  origversion: 1.85.0+dfsg3-1~deb12u3
+  status: legacy
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - debian@fabian.gruenbichler.email
@@ -3174,19 +3046,6 @@
     - sylvestre@debian.org
   categories:
     - misc
-- repo: gentoo
-  srcname: dev-lang/rust-common
-  visiblename: dev-lang/rust-common
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: Common files shared between multiple slots of Rust
-  maintainers:
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
 - repo: debian_13
   subrepo: trixie-security/main
   srcname: rustc
@@ -3249,6 +3108,18 @@
     - sylvestre@debian.org
   categories:
     - rust
+- repo: freebsd
+  srcname: lang/rust-bootstrap
+  binname: armv7-rust-bootstrap
+  visiblename: lang/rust-bootstrap
+  version: 1.99.1
+  origversion: 1.99.1_1
+  status: outdated
+  summary: Create bootstrap compilers for building lang/rust
+  maintainers:
+    - rust@freebsd.org
+  categories:
+    - lang
 - repo: debian_13_backports
   subrepo: trixie-backports/main
   srcname: rustc
@@ -3501,6 +3372,17 @@
     - sylvestre@debian.org
   categories:
     - rust
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Systems programming language focused on safety, speed and concurrency
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: debian_14
   subrepo: forky/main
   srcname: rustc
@@ -3653,6 +3535,38 @@
   visiblename: rustc
   version: 1.98.1
   origversion: 1.98.1+dfsg1-1
+  status: legacy
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - rust
+- repo: debian_14
+  subrepo: forky/main
+  srcname: rustc
+  binnames:
+    - rustc
+    - libstd-rust-1.99
+    - libstd-rust-dev
+    - libstd-rust-dev-windows
+    - libstd-rust-dev-wasm32
+    - libstd-rust-dev-bpf
+    - rust-gdb
+    - rust-lldb
+    - rust-llvm
+    - rust-doc
+    - rust-src
+    - rust-clippy
+    - rustfmt
+    - rust-analyzer
+    - rust-all
+    - cargo
+    - cargo-doc
+  visiblename: rustc
+  version: 1.99.1
+  origversion: 1.99.1+dfsg1-1
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -3748,38 +3662,6 @@
   version: 1.93.1
   origversion: 1.93.1+dfsg1-2
   status: legacy
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - rust
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rustc
-  binnames:
-    - rustc
-    - libstd-rust-1.99
-    - libstd-rust-dev
-    - libstd-rust-dev-windows
-    - libstd-rust-dev-wasm32
-    - libstd-rust-dev-bpf
-    - rust-gdb
-    - rust-lldb
-    - rust-llvm
-    - rust-doc
-    - rust-src
-    - rust-clippy
-    - rustfmt
-    - rust-analyzer
-    - rust-all
-    - cargo
-    - cargo-doc
-  visiblename: rustc
-  version: 1.99.1
-  origversion: 1.99.1+dfsg1-1
-  status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - debian@fabian.gruenbichler.email
@@ -4011,6 +3893,18 @@
     - sylvestre@debian.org
   categories:
     - rust
+- repo: exherbo
+  subrepo: rust
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.100.1
+  origversion: null
+  status: newest
+  summary: A safe, concurrent, practical language
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - dev-lang
 - repo: debian_experimental
   subrepo: experimental/main
   srcname: rustc
@@ -4165,44 +4059,61 @@
     - debian@fabian.gruenbichler.email
     - infinity0@debian.org
     - sylvestre@debian.org
-- repo: exherbo
-  subrepo: rust
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: 1.100.1
-  origversion: null
-  status: newest
-  summary: A safe, concurrent, practical language
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - dev-lang
-- repo: fedora_39
-  subrepo: updates
+- repo: manjaro_testing
+  subrepo: extra
   srcname: rust
+  binname: rust-musl
+  visiblename: rust-musl
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Musl target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rustc
   binnames:
-    - rust
-    - rust-std-static
-    - rust-debugger-common
+    - rustc
+    - libstd-rust-1.99
+    - libstd-rust-dev
+    - libstd-rust-dev-windows
+    - libstd-rust-dev-wasm32
+    - libstd-rust-dev-bpf
     - rust-gdb
     - rust-lldb
+    - rust-llvm
     - rust-doc
-    - cargo
+    - rust-src
+    - rust-clippy
     - rustfmt
     - rust-analyzer
-    - clippy
-    - rust-src
-    - rust-debuginfo
-    - rust-debugsource
-  visiblename: rust
-  version: 1.82.0
-  origversion: 1.82.0-1.fc39
+    - rust-all
+    - cargo
+    - cargo-doc
+  visiblename: rustc
+  version: 1.99.1
+  origversion: 1.99.1+dfsg1-1
   status: outdated
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-DFS-2016)
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+    - sylvestre@debian.org
   categories:
-    - Unspecified
+    - rust
+- repo: freebsd
+  srcname: lang/rust-bootstrap
+  binname: amd64-rust-bootstrap
+  visiblename: lang/rust-bootstrap
+  version: 1.99.1
+  origversion: 1.99.1_1
+  status: outdated
+  summary: Create bootstrap compilers for building lang/rust
+  maintainers:
+    - rust@freebsd.org
+  categories:
+    - lang
 - repo: fedora_40
   subrepo: updates
   srcname: rust
@@ -4278,6 +4189,30 @@
   categories:
     - Unspecified
 - repo: fedora_42
+  subrepo: updates
+  srcname: rust
+  binnames:
+    - rust
+    - rust-std-static
+    - rust-debugger-common
+    - rust-gdb
+    - rust-lldb
+    - rust-doc
+    - cargo
+    - rustfmt
+    - rust-analyzer
+    - clippy
+    - rust-src
+  visiblename: rust
+  version: 1.95.0
+  origversion: 1.95.0-5.fc42
+  status: outdated
+  summary: The Rust Programming Language
+  licenses:
+    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+  categories:
+    - Unspecified
+- repo: fedora_42
   subrepo: release
   srcname: rust
   binnames:
@@ -4301,8 +4236,8 @@
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: updates
+- repo: fedora_43
+  subrepo: release
   srcname: rust
   binnames:
     - rust
@@ -4317,9 +4252,9 @@
     - clippy
     - rust-src
   visiblename: rust
-  version: 1.95.0
-  origversion: 1.95.0-5.fc42
-  status: outdated
+  version: 1.90.0
+  origversion: 1.90.0-1.fc43
+  status: legacy
   summary: The Rust Programming Language
   licenses:
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
@@ -4349,15 +4284,7 @@
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.85.1
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-- repo: fedora_43
+- repo: fedora_44
   subrepo: release
   srcname: rust
   binnames:
@@ -4373,8 +4300,8 @@
     - clippy
     - rust-src
   visiblename: rust
-  version: 1.90.0
-  origversion: 1.90.0-1.fc43
+  version: 1.94.1
+  origversion: 1.94.1-1.fc44
   status: legacy
   summary: The Rust Programming Language
   licenses:
@@ -4405,21 +4332,8 @@
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
-- repo: gentoo
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: Systems programming language originally developed by Mozilla
-  maintainers:
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: fedora_44
-  subrepo: release
+- repo: fedora_45
+  subrepo: updates
   srcname: rust
   binnames:
     - rust
@@ -4434,9 +4348,9 @@
     - clippy
     - rust-src
   visiblename: rust
-  version: 1.94.1
-  origversion: 1.94.1-1.fc44
-  status: legacy
+  version: 1.100.0
+  origversion: 1.100.0-1.fc45
+  status: outdated
   summary: The Rust Programming Language
   licenses:
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
@@ -4466,30 +4380,6 @@
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: rust
-  binnames:
-    - rust
-    - rust-std-static
-    - rust-debugger-common
-    - rust-gdb
-    - rust-lldb
-    - rust-doc
-    - cargo
-    - rustfmt
-    - rust-analyzer
-    - clippy
-    - rust-src
-  visiblename: rust
-  version: 1.100.0
-  origversion: 1.100.0-1.fc45
-  status: outdated
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-  categories:
-    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: rust
@@ -4506,9 +4396,9 @@
     - clippy
     - rust-src
   visiblename: rust
-  version: 1.100.0
-  origversion: 1.100.0-3.fc46
-  status: outdated
+  version: 1.100.1
+  origversion: 1.100.1-1.fc46
+  status: newest
   summary: The Rust Programming Language
   licenses:
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
@@ -4517,30 +4407,6 @@
 - repo: freebsd
   srcname: lang/rust-bootstrap
   binname: aarch64-rust-bootstrap
-  visiblename: lang/rust-bootstrap
-  version: 1.99.1
-  origversion: 1.99.1_1
-  status: outdated
-  summary: Create bootstrap compilers for building lang/rust
-  maintainers:
-    - rust@freebsd.org
-  categories:
-    - lang
-- repo: freebsd
-  srcname: lang/rust-bootstrap
-  binname: amd64-rust-bootstrap
-  visiblename: lang/rust-bootstrap
-  version: 1.99.1
-  origversion: 1.99.1_1
-  status: outdated
-  summary: Create bootstrap compilers for building lang/rust
-  maintainers:
-    - rust@freebsd.org
-  categories:
-    - lang
-- repo: freebsd
-  srcname: lang/rust-bootstrap
-  binname: armv7-rust-bootstrap
   visiblename: lang/rust-bootstrap
   version: 1.99.1
   origversion: 1.99.1_1
@@ -4803,6 +4669,14 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.94.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
 - repo: gentoo
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -4829,14 +4703,6 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.90.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
 - repo: gentoo
   srcname: dev-lang/rust-bin
   visiblename: dev-lang/rust-bin
@@ -4915,6 +4781,17 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: rust
+  binname: rust-src
+  visiblename: rust-src
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Source code for the Rust standard library
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: gentoo
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -4980,14 +4857,6 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.93.1
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
 - repo: gentoo
   srcname: sys-devel/rust-std
   visiblename: sys-devel/rust-std
@@ -5001,14 +4870,6 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.90.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
 - repo: gentoo
   srcname: dev-lang/rust-bin
   visiblename: dev-lang/rust-bin
@@ -5100,14 +4961,6 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.92.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
 - repo: gentoo
   srcname: sys-devel/rust-std
   visiblename: sys-devel/rust-std
@@ -5147,6 +5000,14 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.84.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
 - repo: gentoo
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -5187,6 +5048,32 @@
   categories:
     - dev-lang
 - repo: gentoo
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: Systems programming language originally developed by Mozilla
+  maintainers:
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: gentoo
+  srcname: dev-lang/rust-common
+  visiblename: dev-lang/rust-common
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: Common files shared between multiple slots of Rust
+  maintainers:
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: gentoo
   srcname: sys-devel/rust-std
   visiblename: sys-devel/rust-std
   version: 1.98.1
@@ -5199,14 +5086,6 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.98.1
-  origversion: null
-  status: outdated
-  summary: Compiler for the Rust programming language
 - repo: gentoo
   srcname: dev-lang/rust-bin
   visiblename: dev-lang/rust-bin
@@ -5311,14 +5190,6 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.98.1
-  origversion: null
-  status: outdated
-  summary: Compiler for the Rust programming language
 - repo: gentoo
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -5340,58 +5211,92 @@
   origversion: null
   status: legacy
   summary: Compiler for the Rust programming language
-- repo: gobolinux
-  srcname: Rust
-  visiblename: Rust
-  version: 1.82.0_bin
-  origversion: null
-  status: outdated
-  summary: A systems programming language
-  licenses:
-    - Apache License version 2.0
-- repo: haikuports_master
-  srcname: dev-lang/rust_bin
-  visiblename: dev-lang/rust_bin
-  version: 1.94.1
-  origversion: null
-  status: outdated
-  categories:
-    - dev-lang
-- repo: haikuports_master
-  srcname: dev-lang/rust_wasm_bin
-  visiblename: dev-lang/rust_wasm_bin
-  version: 1.94.1
-  origversion: null
-  status: outdated
-  categories:
-    - dev-lang
-- repo: homebrew
+- repo: gnuguix
   srcname: rust
+  binname: rust
   visiblename: rust
-  version: 1.100.1
+  version: 1.90.0
   origversion: null
-  status: newest
-  summary: Safe, concurrent, practical language
-- repo: homebrew
-  srcname: rust-wasm
-  visiblename: rust-wasm
-  version: 1.100.1
-  origversion: null
-  status: newest
-  summary: Rust standard library and sysroot for WebAssembly targets
-- repo: homebrew
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
   srcname: rust
+  binname: rust
   visiblename: rust
-  version: HEAD
+  version: 1.90.0
   origversion: null
-  status: rolling
-  summary: Safe, concurrent, practical language
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.83.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.81.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.85.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.93.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.92.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.98.1
+  origversion: null
+  status: outdated
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.98.1
+  origversion: null
+  status: outdated
+  summary: Compiler for the Rust programming language
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.87.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
 - repo: kali_rolling
   subrepo: main
   srcname: rustc
   binnames:
     - rustc
-    - libstd-rust-1.98
+    - libstd-rust-1.99
     - libstd-rust-dev
     - libstd-rust-dev-windows
     - libstd-rust-dev-wasm32
@@ -5408,8 +5313,8 @@
     - cargo
     - cargo-doc
   visiblename: rustc
-  version: 1.98.1
-  origversion: 1.98.1+dfsg1-1
+  version: 1.99.1
+  origversion: 1.99.1+dfsg1-1
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -5456,148 +5361,11 @@
   maintainers:
     - owen@owenrafferty.com
 - repo: liguros_stable
-  srcname: dev-lang/rust-common
-  visiblename: dev-lang/rust-common
-  version: 1.89.0
-  origversion: null
-  status: outdated
-  summary: Common files shared between multiple slots of Rust
-  maintainers:
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.83.0
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
-- repo: liguros_stable
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
-  version: 1.83.0
-  origversion: 1.83.0-r3
-  status: legacy
-  summary: Systems programming language from Mozilla
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: dev-lang/rust-common
-  visiblename: dev-lang/rust-common
-  version: 1.83.0
+  version: "9999"
   origversion: null
-  status: legacy
-  summary: Common files shared between multiple slots of Rust
-  maintainers:
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.85.0
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
-- repo: liguros_stable
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: 1.85.0
-  origversion: 1.85.0-r2
-  status: legacy
-  summary: Systems programming language originally developed by Mozilla
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.82.0
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
-- repo: liguros_stable
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: 1.82.0
-  origversion: 1.82.0-r103
-  status: legacy
-  summary: Systems programming language from Mozilla
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: dev-lang/rust-common
-  visiblename: dev-lang/rust-common
-  version: 1.82.0
-  origversion: null
-  status: legacy
-  summary: Common files shared between multiple slots of Rust
-  maintainers:
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.85.1
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
-- repo: liguros_stable
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: 1.85.1
-  origversion: 1.85.1-r1
-  status: legacy
+  status: rolling
   summary: Systems programming language originally developed by Mozilla
   maintainers:
     - rust@gentoo.org
@@ -5609,9 +5377,9 @@
 - repo: liguros_stable
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
-  version: 1.85.1
+  version: "9999"
   origversion: null
-  status: legacy
+  status: rolling
   summary: Common files shared between multiple slots of Rust
   maintainers:
     - rust@gentoo.org
@@ -5619,20 +5387,6 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.81.0
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
 - repo: liguros_stable
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
@@ -5647,16 +5401,6 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: msys2_clang64
-  srcname: mingw-w64-rust
-  binname: mingw-w64-clang-x86_64-rust-emscripten
-  visiblename: mingw-w64-clang-x86_64-rust-emscripten
-  version: 1.100.1
-  origversion: 1.100.1-1
-  status: newest
-  summary: Emscripten target for Rust (mingw-w64)
-  licenses:
-    - spdx:Apache-2.0 AND MIT
 - repo: liguros_stable
   srcname: dev-lang/rust-bin
   visiblename: dev-lang/rust-bin
@@ -5687,7 +5431,7 @@
 - repo: liguros_stable
   srcname: sys-devel/rust-std
   visiblename: sys-devel/rust-std
-  version: 1.86.0
+  version: 1.81.0
   origversion: null
   status: legacy
   summary: Rust standard library, standalone (for crossdev)
@@ -5701,9 +5445,9 @@
 - repo: liguros_stable
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
-  version: 1.86.0
-  origversion: 1.86.0-r2
-  status: legacy
+  version: 1.89.0
+  origversion: null
+  status: outdated
   summary: Systems programming language originally developed by Mozilla
   maintainers:
     - rust@gentoo.org
@@ -5712,36 +5456,23 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: msys2_msys2
-  subrepo: x86_64
+- repo: manjaro_testing
+  subrepo: extra
   srcname: rust
-  binname: rust
-  visiblename: rust
+  binname: lib32-rust-libs
+  visiblename: lib32-rust-libs
   version: 1.100.1
-  origversion: 1.100.1-1
+  origversion: 1:1.100.1-1
   status: newest
-  summary: Systems programming language focused on safety, speed and concurrency
+  summary: 32-bit target and libraries for Rust
   licenses:
-    - spdx:Apache-2.0 AND MIT
-- repo: liguros_develop
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.98.1
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
+    - Apache-2.0 OR MIT
 - repo: liguros_stable
   srcname: dev-lang/rust-bin
   visiblename: dev-lang/rust-bin
-  version: 1.86.0
-  origversion: 1.86.0-r1
-  status: legacy
+  version: 1.89.0
+  origversion: null
+  status: outdated
   summary: Systems programming language from Mozilla
   maintainers:
     - dev@liguros.net
@@ -5750,12 +5481,34 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: rust
+  binname: rust-aarch64-musl
+  visiblename: rust-aarch64-musl
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: AArch64 Musl target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: rust
+  binname: rustc-dev
+  visiblename: rustc-dev
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Compiler libraries for Rust
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: liguros_stable
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
-  version: 1.86.0
+  version: 1.89.0
   origversion: null
-  status: legacy
+  status: outdated
   summary: Common files shared between multiple slots of Rust
   maintainers:
     - rust@gentoo.org
@@ -5780,9 +5533,37 @@
 - repo: liguros_stable
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
-  version: 1.89.0
+  version: 1.85.0
+  origversion: 1.85.0-r2
+  status: legacy
+  summary: Systems programming language originally developed by Mozilla
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.85.0
   origversion: null
-  status: outdated
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
+- repo: liguros_stable
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.88.0
+  origversion: null
+  status: legacy
   summary: Systems programming language originally developed by Mozilla
   maintainers:
     - rust@gentoo.org
@@ -5794,9 +5575,9 @@
 - repo: liguros_stable
   srcname: dev-lang/rust-bin
   visiblename: dev-lang/rust-bin
-  version: 1.89.0
+  version: 1.88.0
   origversion: null
-  status: outdated
+  status: legacy
   summary: Systems programming language from Mozilla
   maintainers:
     - dev@liguros.net
@@ -5805,21 +5586,23 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: openindiana
-  subrepo: hipster
-  srcname: rustc
-  binname: developer/lang/rustc
-  visiblename: rustc
-  version: 1.100.0
+- repo: liguros_stable
+  srcname: dev-lang/rust-common
+  visiblename: dev-lang/rust-common
+  version: 1.88.0
   origversion: null
-  status: outdated
-  summary: Rust - Safe, concurrent, practical language
+  status: legacy
+  summary: Common files shared between multiple slots of Rust
+  maintainers:
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
-    - Development/Other Languages
+    - dev-lang
 - repo: liguros_stable
   srcname: sys-devel/rust-std
   visiblename: sys-devel/rust-std
-  version: 1.84.1
+  version: 1.88.0
   origversion: null
   status: legacy
   summary: Rust standard library, standalone (for crossdev)
@@ -5830,6 +5613,42 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Systems programming language focused on safety, speed and concurrency
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rust
+  binname: rust-musl
+  visiblename: rust-musl
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Musl target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: liguros_stable
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.84.0
+  origversion: 1.84.0-r2
+  status: legacy
+  summary: Systems programming language from Mozilla
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
 - repo: liguros_stable
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
@@ -5860,73 +5679,7 @@
 - repo: liguros_stable
   srcname: sys-devel/rust-std
   visiblename: sys-devel/rust-std
-  version: 1.88.0
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
-- repo: liguros_stable
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: 1.88.0
-  origversion: null
-  status: legacy
-  summary: Systems programming language originally developed by Mozilla
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: dev-lang/rust-bin
-  visiblename: dev-lang/rust-bin
-  version: 1.88.0
-  origversion: null
-  status: legacy
-  summary: Systems programming language from Mozilla
-  maintainers:
-    - dev@liguros.net
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: rust
-  binname: rust-src
-  visiblename: rust-src
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: Source code for the Rust standard library
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: liguros_stable
-  srcname: dev-lang/rust-common
-  visiblename: dev-lang/rust-common
-  version: 1.88.0
-  origversion: null
-  status: legacy
-  summary: Common files shared between multiple slots of Rust
-  maintainers:
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.87.0
+  version: 1.84.1
   origversion: null
   status: legacy
   summary: Rust standard library, standalone (for crossdev)
@@ -5979,37 +5732,24 @@
   categories:
     - dev-lang
 - repo: liguros_stable
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: "9999"
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.87.0
   origversion: null
-  status: rolling
-  summary: Systems programming language originally developed by Mozilla
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
   maintainers:
     - rust@gentoo.org
     - navi@vlhl.dev
   licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
-    - dev-lang
-- repo: liguros_stable
-  srcname: dev-lang/rust-common
-  visiblename: dev-lang/rust-common
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: Common files shared between multiple slots of Rust
-  maintainers:
-    - rust@gentoo.org
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
+    - sys-devel
 - repo: liguros_stable
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
-  version: 1.84.0
-  origversion: 1.84.0-r2
+  version: 1.82.0
+  origversion: 1.82.0-r103
   status: legacy
   summary: Systems programming language from Mozilla
   maintainers:
@@ -6019,16 +5759,203 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: msys2_clang64
-  srcname: mingw-w64-rust
-  binname: mingw-w64-clang-x86_64-rust-src
-  visiblename: mingw-w64-clang-x86_64-rust-src
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rust
+  binname: rust-aarch64-musl
+  visiblename: rust-aarch64-musl
   version: 1.100.1
-  origversion: 1.100.1-1
+  origversion: 1:1.100.1-1
   status: newest
-  summary: Source code for the Rust standard library (mingw-w64)
+  summary: AArch64 Musl target for Rust
   licenses:
-    - spdx:Apache-2.0 AND MIT
+    - Apache-2.0 OR MIT
+- repo: liguros_stable
+  srcname: dev-lang/rust-common
+  visiblename: dev-lang/rust-common
+  version: 1.82.0
+  origversion: null
+  status: legacy
+  summary: Common files shared between multiple slots of Rust
+  maintainers:
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.82.0
+  origversion: null
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
+- repo: liguros_stable
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.86.0
+  origversion: 1.86.0-r2
+  status: legacy
+  summary: Systems programming language originally developed by Mozilla
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: dev-lang/rust-bin
+  visiblename: dev-lang/rust-bin
+  version: 1.86.0
+  origversion: 1.86.0-r1
+  status: legacy
+  summary: Systems programming language from Mozilla
+  maintainers:
+    - dev@liguros.net
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: dev-lang/rust-common
+  visiblename: dev-lang/rust-common
+  version: 1.86.0
+  origversion: null
+  status: legacy
+  summary: Common files shared between multiple slots of Rust
+  maintainers:
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.86.0
+  origversion: null
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rust
+  binname: rust-aarch64-gnu
+  visiblename: rust-aarch64-gnu
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: AArch64 GNU target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rust
+  binname: rust-src
+  visiblename: rust-src
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Source code for the Rust standard library
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: liguros_stable
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.85.1
+  origversion: 1.85.1-r1
+  status: legacy
+  summary: Systems programming language originally developed by Mozilla
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: dev-lang/rust-common
+  visiblename: dev-lang/rust-common
+  version: 1.85.1
+  origversion: null
+  status: legacy
+  summary: Common files shared between multiple slots of Rust
+  maintainers:
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.85.1
+  origversion: null
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
+- repo: liguros_stable
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.83.0
+  origversion: 1.83.0-r3
+  status: legacy
+  summary: Systems programming language from Mozilla
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: dev-lang/rust-common
+  visiblename: dev-lang/rust-common
+  version: 1.83.0
+  origversion: null
+  status: legacy
+  summary: Common files shared between multiple slots of Rust
+  maintainers:
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+- repo: liguros_stable
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.83.0
+  origversion: null
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
 - repo: liguros_develop
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -6042,6 +5969,28 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rust
+  binname: rust-wasm
+  visiblename: rust-wasm
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: WebAssembly targets for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rust
+  binname: lib32-rust-libs
+  visiblename: lib32-rust-libs
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: 32-bit target and libraries for Rust
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: liguros_develop
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
@@ -6107,17 +6056,6 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
-- repo: openindiana
-  subrepo: hipster
-  srcname: rustc
-  binname: developer/lang/rustc
-  visiblename: rustc
-  version: 1.96.0
-  origversion: null
-  status: legacy
-  summary: Rust - Safe, concurrent, practical language
-  categories:
-    - Development/Other Languages
 - repo: liguros_develop
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -6136,7 +6074,7 @@
   visiblename: dev-lang/rust-bin
   version: 1.100.0
   origversion: null
-  status: outdated
+  status: legacy
   summary: Systems programming language from Mozilla
   maintainers:
     - dev@liguros.net
@@ -6145,6 +6083,17 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: rust
+  binname: rust-aarch64-gnu
+  visiblename: rust-aarch64-gnu
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: AArch64 GNU target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: liguros_develop
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
@@ -6276,17 +6225,6 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: openindiana
-  subrepo: hipster
-  srcname: rustc
-  binname: developer/lang/rustc
-  visiblename: rustc
-  version: 1.99.0
-  origversion: null
-  status: legacy
-  summary: Rust - Safe, concurrent, practical language
-  categories:
-    - Development/Other Languages
 - repo: liguros_develop
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -6314,6 +6252,17 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rust
+  binname: rustc-dev
+  visiblename: rustc-dev
+  version: 1.100.1
+  origversion: 1:1.100.1-1
+  status: newest
+  summary: Compiler libraries for Rust
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: liguros_develop
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
@@ -6327,6 +6276,19 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+- repo: liguros_develop
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.98.1
+  origversion: null
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
 - repo: liguros_develop
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -6496,26 +6458,6 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-- repo: macports
-  srcname: lang/rust
-  binname: rust-src
-  visiblename: rust-src
-  version: 1.100.1
-  origversion: null
-  status: newest
-  summary: Rust source code for the Rust programming language
-  maintainers:
-    - mcalhoun@macports
-    - marcuscalhoun-lopez@github
-  licenses:
-    - MIT
-    - Apache-2
-    - BSD
-    - zlib
-    - NCSA
-    - Permissive
-  categories:
-    - lang
 - repo: liguros_develop
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
@@ -6542,6 +6484,17 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
+- repo: openindiana
+  subrepo: hipster
+  srcname: rustc
+  binname: developer/lang/rustc
+  visiblename: rustc
+  version: 1.96.0
+  origversion: null
+  status: legacy
+  summary: Rust - Safe, concurrent, practical language
+  categories:
+    - Development/Other Languages
 - repo: liguros_develop
   srcname: dev-lang/rust-common
   visiblename: dev-lang/rust-common
@@ -6581,6 +6534,30 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
+- repo: msys2_clang64
+  srcname: mingw-w64-rust
+  binname: mingw-w64-clang-x86_64-rust-wasm
+  visiblename: mingw-w64-clang-x86_64-rust-wasm
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
+  summary: WebAssembly targets for Rust (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0 AND MIT
+- repo: liguros_develop
+  srcname: dev-lang/rust-bin
+  visiblename: dev-lang/rust-bin
+  version: 1.100.1
+  origversion: null
+  status: newest
+  summary: Systems programming language from Mozilla
+  maintainers:
+    - dev@liguros.net
+    - rust@gentoo.org
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
 - repo: liguros_develop
   srcname: dev-lang/rust
   visiblename: dev-lang/rust
@@ -6627,39 +6604,26 @@
     - Permissive
   categories:
     - lang
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: rust
-  binname: rust-aarch64-musl
-  visiblename: rust-aarch64-musl
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: AArch64 Musl target for Rust
+- repo: macports
+  srcname: lang/rust
+  binname: rust-src
+  visiblename: rust-src
+  version: 1.100.1
+  origversion: null
+  status: newest
+  summary: Rust source code for the Rust programming language
+  maintainers:
+    - mcalhoun@macports
+    - marcuscalhoun-lopez@github
   licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rust
-  binname: rust-aarch64-gnu
-  visiblename: rust-aarch64-gnu
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: AArch64 GNU target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: rust
-  binname: lib32-rust-libs
-  visiblename: lib32-rust-libs
-  version: 1.100.0
-  origversion: 1:1.100.0-1
-  status: outdated
-  summary: 32-bit target and libraries for Rust
-  licenses:
-    - Apache-2.0 OR MIT
+    - MIT
+    - Apache-2
+    - BSD
+    - zlib
+    - NCSA
+    - Permissive
+  categories:
+    - lang
 - repo: mageia_10
   subrepo: core/release
   srcname: rust
@@ -6723,12 +6687,12 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: rust
-  binname: rustc-dev
-  visiblename: rustc-dev
+  binname: rust-aarch64-musl
+  visiblename: rust-aarch64-musl
   version: 1.100.0
   origversion: 1:1.100.0-1
   status: outdated
-  summary: Compiler libraries for Rust
+  summary: AArch64 Musl target for Rust
   licenses:
     - Apache-2.0 OR MIT
 - repo: manjaro_stable
@@ -6756,23 +6720,23 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: rust
-  binname: rust-wasm
-  visiblename: rust-wasm
+  binname: rustc-dev
+  visiblename: rustc-dev
   version: 1.100.0
   origversion: 1:1.100.0-1
   status: outdated
-  summary: WebAssembly targets for Rust
+  summary: Compiler libraries for Rust
   licenses:
     - Apache-2.0 OR MIT
 - repo: manjaro_stable
   subrepo: extra
   srcname: rust
-  binname: rust-musl
-  visiblename: rust-musl
+  binname: rust-src
+  visiblename: rust-src
   version: 1.100.0
   origversion: 1:1.100.0-1
   status: outdated
-  summary: Musl target for Rust
+  summary: Source code for the Rust standard library
   licenses:
     - Apache-2.0 OR MIT
 - repo: manjaro_stable
@@ -6786,16 +6750,17 @@
   summary: 32-bit target and libraries for Rust
   licenses:
     - Apache-2.0 OR MIT
-- repo: msys2_clang64
-  srcname: mingw-w64-rust
-  binname: mingw-w64-clang-x86_64-rust
-  visiblename: mingw-w64-clang-x86_64-rust
-  version: 1.100.1
-  origversion: 1.100.1-1
-  status: newest
-  summary: Systems programming language focused on safety, speed and concurrency (mingw-w64)
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: rust
+  binname: rust-musl
+  visiblename: rust-musl
+  version: 1.100.0
+  origversion: 1:1.100.0-1
+  status: outdated
+  summary: Musl target for Rust
   licenses:
-    - spdx:Apache-2.0 AND MIT
+    - Apache-2.0 OR MIT
 - repo: msys2_clang64
   srcname: mingw-w64-rust
   binname: mingw-w64-clang-x86_64-rustc-dev
@@ -6808,8 +6773,58 @@
     - spdx:Apache-2.0 AND MIT
 - repo: msys2_clang64
   srcname: mingw-w64-rust
-  binname: mingw-w64-clang-x86_64-rust-wasm
-  visiblename: mingw-w64-clang-x86_64-rust-wasm
+  binname: mingw-w64-clang-x86_64-rust-emscripten
+  visiblename: mingw-w64-clang-x86_64-rust-emscripten
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
+  summary: Emscripten target for Rust (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0 AND MIT
+- repo: msys2_clang64
+  srcname: mingw-w64-rust
+  binname: mingw-w64-clang-x86_64-rust
+  visiblename: mingw-w64-clang-x86_64-rust
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
+  summary: Systems programming language focused on safety, speed and concurrency (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0 AND MIT
+- repo: msys2_clang64
+  srcname: mingw-w64-rust
+  binname: mingw-w64-clang-x86_64-rust-src
+  visiblename: mingw-w64-clang-x86_64-rust-src
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
+  summary: Source code for the Rust standard library (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0 AND MIT
+- repo: msys2_clangarm64
+  srcname: mingw-w64-rust
+  binname: mingw-w64-clang-aarch64-rust-src
+  visiblename: mingw-w64-clang-aarch64-rust-src
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
+  summary: Source code for the Rust standard library (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0 AND MIT
+- repo: msys2_clangarm64
+  srcname: mingw-w64-rust
+  binname: mingw-w64-clang-aarch64-rustc-dev
+  visiblename: mingw-w64-clang-aarch64-rustc-dev
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
+  summary: Compiler libraries for Rust (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0 AND MIT
+- repo: msys2_clangarm64
+  srcname: mingw-w64-rust
+  binname: mingw-w64-clang-aarch64-rust-wasm
+  visiblename: mingw-w64-clang-aarch64-rust-wasm
   version: 1.100.1
   origversion: 1.100.1-1
   status: newest
@@ -6836,34 +6851,15 @@
   summary: Systems programming language focused on safety, speed and concurrency (mingw-w64)
   licenses:
     - spdx:Apache-2.0 AND MIT
-- repo: msys2_clangarm64
+- repo: msys2_mingw
+  subrepo: x86_64
   srcname: mingw-w64-rust
-  binname: mingw-w64-clang-aarch64-rustc-dev
-  visiblename: mingw-w64-clang-aarch64-rustc-dev
+  binname: mingw-w64-x86_64-rustc-dev
+  visiblename: mingw-w64-x86_64-rustc-dev
   version: 1.100.1
   origversion: 1.100.1-1
   status: newest
   summary: Compiler libraries for Rust (mingw-w64)
-  licenses:
-    - spdx:Apache-2.0 AND MIT
-- repo: msys2_clangarm64
-  srcname: mingw-w64-rust
-  binname: mingw-w64-clang-aarch64-rust-wasm
-  visiblename: mingw-w64-clang-aarch64-rust-wasm
-  version: 1.100.1
-  origversion: 1.100.1-1
-  status: newest
-  summary: WebAssembly targets for Rust (mingw-w64)
-  licenses:
-    - spdx:Apache-2.0 AND MIT
-- repo: msys2_clangarm64
-  srcname: mingw-w64-rust
-  binname: mingw-w64-clang-aarch64-rust-src
-  visiblename: mingw-w64-clang-aarch64-rust-src
-  version: 1.100.1
-  origversion: 1.100.1-1
-  status: newest
-  summary: Source code for the Rust standard library (mingw-w64)
   licenses:
     - spdx:Apache-2.0 AND MIT
 - repo: msys2_mingw
@@ -6871,9 +6867,9 @@
   srcname: mingw-w64-rust
   binname: mingw-w64-x86_64-rust-src
   visiblename: mingw-w64-x86_64-rust-src
-  version: 1.100.0
-  origversion: 1.100.0-2
-  status: outdated
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
   summary: Source code for the Rust standard library (mingw-w64)
   licenses:
     - spdx:Apache-2.0 AND MIT
@@ -6882,42 +6878,21 @@
   srcname: mingw-w64-rust
   binname: mingw-w64-x86_64-rust
   visiblename: mingw-w64-x86_64-rust
-  version: 1.100.0
-  origversion: 1.100.0-2
-  status: outdated
-  summary: Systems programming language focused on safety, speed and concurrency (mingw-w64)
-  licenses:
-    - spdx:Apache-2.0 AND MIT
-- repo: msys2_mingw
-  subrepo: x86_64
-  srcname: mingw-w64-rust
-  binname: mingw-w64-x86_64-rustc-dev
-  visiblename: mingw-w64-x86_64-rustc-dev
-  version: 1.100.0
-  origversion: 1.100.0-2
-  status: outdated
-  summary: Compiler libraries for Rust (mingw-w64)
-  licenses:
-    - spdx:Apache-2.0 AND MIT
-- repo: openindiana
-  subrepo: hipster
-  srcname: rustc
-  binname: developer/lang/rustc
-  visiblename: rustc
-  version: 1.99.1
-  origversion: null
-  status: legacy
-  summary: Rust - Safe, concurrent, practical language
-  categories:
-    - Development/Other Languages
-- repo: msys2_ucrt64
-  srcname: mingw-w64-rust
-  binname: mingw-w64-ucrt-x86_64-rust
-  visiblename: mingw-w64-ucrt-x86_64-rust
   version: 1.100.1
   origversion: 1.100.1-1
   status: newest
   summary: Systems programming language focused on safety, speed and concurrency (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0 AND MIT
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
+  summary: Systems programming language focused on safety, speed and concurrency
   licenses:
     - spdx:Apache-2.0 AND MIT
 - repo: msys2_ucrt64
@@ -6932,12 +6907,12 @@
     - spdx:Apache-2.0 AND MIT
 - repo: msys2_ucrt64
   srcname: mingw-w64-rust
-  binname: mingw-w64-ucrt-x86_64-rustc-dev
-  visiblename: mingw-w64-ucrt-x86_64-rustc-dev
+  binname: mingw-w64-ucrt-x86_64-rust
+  visiblename: mingw-w64-ucrt-x86_64-rust
   version: 1.100.1
   origversion: 1.100.1-1
   status: newest
-  summary: Compiler libraries for Rust (mingw-w64)
+  summary: Systems programming language focused on safety, speed and concurrency (mingw-w64)
   licenses:
     - spdx:Apache-2.0 AND MIT
 - repo: msys2_ucrt64
@@ -6958,6 +6933,16 @@
   origversion: 1.100.1-1
   status: newest
   summary: Source code for the Rust standard library (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0 AND MIT
+- repo: msys2_ucrt64
+  srcname: mingw-w64-rust
+  binname: mingw-w64-ucrt-x86_64-rustc-dev
+  visiblename: mingw-w64-ucrt-x86_64-rustc-dev
+  version: 1.100.1
+  origversion: 1.100.1-1
+  status: newest
+  summary: Compiler libraries for Rust (mingw-w64)
   licenses:
     - spdx:Apache-2.0 AND MIT
 - repo: nix_stable_25_11
@@ -7001,6 +6986,17 @@
   licenses:
     - MIT
     - Apache-2.0
+- repo: openindiana
+  subrepo: hipster
+  srcname: rustc
+  binname: developer/lang/rustc
+  visiblename: rustc
+  version: 1.96.1
+  origversion: null
+  status: legacy
+  summary: Rust - Safe, concurrent, practical language
+  categories:
+    - Development/Other Languages
 - repo: nix_unstable
   srcname: rustc
   visiblename: rustc
@@ -7101,6 +7097,31 @@
     - semarie@kapouay.eu.org
   categories:
     - lang
+- repo: openeuler_25_03
+  srcname: rust
+  binnames:
+    - rust
+    - rust-std-static
+    - rust-debugger-common
+    - rust-gdb
+    - rust-lldb
+    - cargo
+    - rustfmt
+    - rust-analyzer
+    - clippy
+    - rust-src
+    - rust-help
+    - rust-debuginfo
+    - rust-debugsource
+  visiblename: rust
+  version: 1.85.0
+  origversion: 1.85.0-1.oe2503
+  status: outdated
+  summary: The Rust Programming Language
+  licenses:
+    - Apache-2.0 OR MIT
+  categories:
+    - Unspecified
 - repo: openbsd
   srcname: lang/rust
   binname: rust-bootstrap
@@ -7150,48 +7171,12 @@
     - Apache-2.0 OR MIT
   categories:
     - Unspecified
-- repo: openeuler_25_03
-  srcname: rust
-  binnames:
-    - rust
-    - rust-std-static
-    - rust-debugger-common
-    - rust-gdb
-    - rust-lldb
-    - cargo
-    - rustfmt
-    - rust-analyzer
-    - clippy
-    - rust-src
-    - rust-help
-    - rust-debuginfo
-    - rust-debugsource
-  visiblename: rust
-  version: 1.85.0
-  origversion: 1.85.0-1.oe2503
-  status: outdated
-  summary: The Rust Programming Language
-  licenses:
-    - Apache-2.0 OR MIT
-  categories:
-    - Unspecified
 - repo: openindiana
   subrepo: hipster
   srcname: rustc
   binname: developer/lang/rustc
   visiblename: rustc
   version: 1.95.0
-  origversion: null
-  status: legacy
-  summary: Rust - Safe, concurrent, practical language
-  categories:
-    - Development/Other Languages
-- repo: openindiana
-  subrepo: hipster
-  srcname: rustc
-  binname: developer/lang/rustc
-  visiblename: rustc
-  version: 1.96.1
   origversion: null
   status: legacy
   summary: Rust - Safe, concurrent, practical language
@@ -7227,6 +7212,39 @@
   version: 1.98.1
   origversion: null
   status: legacy
+  summary: Rust - Safe, concurrent, practical language
+  categories:
+    - Development/Other Languages
+- repo: openindiana
+  subrepo: hipster
+  srcname: rustc
+  binname: developer/lang/rustc
+  visiblename: rustc
+  version: 1.99.0
+  origversion: null
+  status: legacy
+  summary: Rust - Safe, concurrent, practical language
+  categories:
+    - Development/Other Languages
+- repo: openindiana
+  subrepo: hipster
+  srcname: rustc
+  binname: developer/lang/rustc
+  visiblename: rustc
+  version: 1.99.1
+  origversion: null
+  status: legacy
+  summary: Rust - Safe, concurrent, practical language
+  categories:
+    - Development/Other Languages
+- repo: openindiana
+  subrepo: hipster
+  srcname: rustc
+  binname: developer/lang/rustc
+  visiblename: rustc
+  version: 1.100.0
+  origversion: null
+  status: outdated
   summary: Rust - Safe, concurrent, practical language
   categories:
     - Development/Other Languages
@@ -7294,7 +7312,7 @@
     - rustc-apidocs
   visiblename: rustc
   version: 1.100.1
-  origversion: 1.100.1-1mamba
+  origversion: 1.100.1-2mamba
   status: newest
   summary: The Rust programming language, designed to be a safe, concurrent, practical language
   maintainers:
@@ -7407,24 +7425,6 @@
     - (ASL 2.0 or MIT) and (BSD and MIT)
   categories:
     - Development/Other
-- repo: slackware64_15_0
-  subrepo: extra
-  binname: rust
-  visiblename: rust
-  version: 1.88.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: rust
-  visiblename: rust
-  version: 1.100.1
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
   srcname: rust
@@ -7927,8 +7927,8 @@
     - rust-src
     - cargo
   visiblename: rust
-  version: 1.99.0
-  origversion: 1.99.0-1.1
+  version: 1.100.0
+  origversion: 1.100.0-1.1
   status: outdated
   summary: A systems programming language
   licenses:
@@ -7937,16 +7937,16 @@
     - Development/Languages/Rust
 - repo: opensuse_tumbleweed
   subrepo: src-oss
-  srcname: rust1.99
+  srcname: rust1.100
   binnames:
-    - rust1.99
-    - rust1.99-debuginfo
-    - rust1.99-debugsource
-    - cargo1.99
-    - rust1.99-src
-  visiblename: rust1.99
-  version: 1.99.0
-  origversion: 1.99.0-1.1
+    - rust1.100
+    - rust1.100-debuginfo
+    - rust1.100-debugsource
+    - cargo1.100
+    - rust1.100-src
+  visiblename: rust1.100
+  version: 1.100.0
+  origversion: 1.100.0-1.1
   status: outdated
   summary: A systems programming language
   licenses:
@@ -8205,6 +8205,24 @@
     - Apache-2.0 OR MIT
   categories:
     - Development/Languages/Rust
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: rust1.99
+  binnames:
+    - rust1.99
+    - rust1.99-debuginfo
+    - rust1.99-debugsource
+    - cargo1.99
+    - rust1.99-src
+  visiblename: rust1.99
+  version: 1.99.0
+  origversion: 1.99.0-1.1
+  status: legacy
+  summary: A systems programming language
+  licenses:
+    - Apache-2.0 OR MIT
+  categories:
+    - Development/Languages/Rust
 - repo: pacstall
   srcname: rust-bin
   binname: rust-bin
@@ -8215,28 +8233,6 @@
   summary: Rust is a systems programming language that runs blazingly fast, prevents segfaults, and guarantees thread safety
   maintainers:
     - xdavius@github.com
-- repo: parabola
-  subrepo: extra
-  srcname: rust
-  binname: rust-musl
-  visiblename: rust-musl
-  version: 1.99.1
-  origversion: 1:1.99.1-1
-  status: outdated
-  summary: Musl target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: parabola
-  subrepo: extra
-  srcname: rust
-  binname: rust-aarch64-gnu
-  visiblename: rust-aarch64-gnu
-  version: 1.99.1
-  origversion: 1:1.99.1-1
-  status: outdated
-  summary: AArch64 GNU target for Rust
-  licenses:
-    - Apache-2.0 OR MIT
 - repo: parabola
   subrepo: extra
   srcname: rust
@@ -8290,6 +8286,28 @@
   origversion: 1:1.99.1-1
   status: outdated
   summary: Source code for the Rust standard library
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: parabola
+  subrepo: extra
+  srcname: rust
+  binname: rust-musl
+  visiblename: rust-musl
+  version: 1.99.1
+  origversion: 1:1.99.1-1
+  status: outdated
+  summary: Musl target for Rust
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: parabola
+  subrepo: extra
+  srcname: rust
+  binname: rust-aarch64-gnu
+  visiblename: rust-aarch64-gnu
+  version: 1.99.1
+  origversion: 1:1.99.1-1
+  status: outdated
+  summary: AArch64 GNU target for Rust
   licenses:
     - Apache-2.0 OR MIT
 - repo: pardus_21
@@ -8638,21 +8656,6 @@
     - sylvestre@debian.org
   categories:
     - devel
-- repo: solus
-  srcname: rust
-  binname: rust-devel
-  visiblename: rust-devel
-  version: 1.98.1
-  origversion: null
-  status: outdated
-  summary: Tools and stdlib source for developing with Rust
-  maintainers:
-    - josephriches@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
-  categories:
-    - programming.devel
 - repo: raspbian_stable
   subrepo: main
   srcname: rustc
@@ -8751,9 +8754,9 @@
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.100.0
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Systems programming language from Mozilla
   maintainers:
     - fallback-mnt-ravenports@repology
@@ -9012,9 +9015,9 @@
 - repo: side
   srcname: development/toolchain/rust
   visiblename: rust
-  version: 1.85.1
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: The Rust Programming Language.
   maintainers:
     - uglyside@yandex.ru
@@ -9048,13 +9051,79 @@
   status: newest
   maintainers:
     - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: extra
+  binname: rust
+  visiblename: rust
+  version: 1.88.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: rust
+  visiblename: rust
+  version: 1.100.1
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slitaz_x86_64
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.99.1
+  origversion: null
+  status: outdated
+  summary: The Rust programming language.
+  maintainers:
+    - al.bobylev@gmail.com
+  licenses:
+    - MIT
+    - Apache
+    - BSD
+  categories:
+    - development
+- repo: slitaz_x86_64
+  srcname: rust
+  binname: rust-cargo
+  visiblename: rust-cargo
+  version: 1.99.1
+  origversion: null
+  status: outdated
+  summary: The Rust programming language.
+  maintainers:
+    - al.bobylev@gmail.com
+  licenses:
+    - MIT
+    - Apache
+    - BSD
+  categories:
+    - development
+- repo: slitaz_x86_64
+  srcname: rust
+  binname: rust-doc
+  visiblename: rust-doc
+  version: 1.99.1
+  origversion: null
+  status: outdated
+  summary: The Rust programming language.
+  maintainers:
+    - al.bobylev@gmail.com
+  licenses:
+    - MIT
+    - Apache
+    - BSD
+  categories:
+    - development
 - repo: solus
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.98.1
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: A fast and secure system programming language
   maintainers:
     - josephriches@gmail.com
@@ -9067,9 +9136,9 @@
   srcname: rust
   binname: rust-32bit
   visiblename: rust-32bit
-  version: 1.98.1
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: 32-bit libraries for rust
   maintainers:
     - josephriches@gmail.com
@@ -9082,9 +9151,9 @@
   srcname: rust
   binname: rust-32bit-dbginfo
   visiblename: rust-32bit-dbginfo
-  version: 1.98.1
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: 32-bit debug symbols for rust
   maintainers:
     - josephriches@gmail.com
@@ -9097,9 +9166,9 @@
   srcname: rust
   binname: rust-dbginfo
   visiblename: rust-dbginfo
-  version: 1.98.1
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Debug symbols for rust
   maintainers:
     - josephriches@gmail.com
@@ -9108,6 +9177,21 @@
     - MIT
   categories:
     - debug
+- repo: solus
+  srcname: rust
+  binname: rust-devel
+  visiblename: rust-devel
+  version: 1.100.1
+  origversion: null
+  status: newest
+  summary: Tools and stdlib source for developing with Rust
+  maintainers:
+    - josephriches@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
+  categories:
+    - programming.devel
 - repo: spack
   srcname: rust
   visiblename: rust
@@ -9215,9 +9299,9 @@
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.100.0
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Systems programming language focused on safety, speed and concurrency
   maintainers:
     - termux@github
@@ -9599,33 +9683,6 @@
   categories:
     - universe/devel
 - repo: ubuntu_25_04
-  subrepo: plucky/main
-  srcname: rustc-1.84
-  binnames:
-    - rustc-1.84
-    - libstd-rust-1.84
-    - libstd-rust-1.84-dev
-    - rust-1.84-gdb
-    - rust-1.84-lldb
-    - rust-1.84-doc
-    - rust-1.84-src
-    - rust-1.84-clippy
-    - rustfmt-1.84
-    - rust-1.84-all
-    - cargo-1.84
-    - cargo-1.84-doc
-  visiblename: rustc-1.84
-  version: 1.84.1+dfsg0ubuntu1
-  origversion: 1.84.1+dfsg0ubuntu1-0ubuntu1
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - devel
-- repo: ubuntu_25_04
   subrepo: plucky/universe
   srcname: rustc-1.82
   binnames:
@@ -9733,6 +9790,33 @@
     - sylvestre@debian.org
   categories:
     - universe/devel
+- repo: ubuntu_25_04
+  subrepo: plucky/main
+  srcname: rustc-1.84
+  binnames:
+    - rustc-1.84
+    - libstd-rust-1.84
+    - libstd-rust-1.84-dev
+    - rust-1.84-gdb
+    - rust-1.84-lldb
+    - rust-1.84-doc
+    - rust-1.84-src
+    - rust-1.84-clippy
+    - rustfmt-1.84
+    - rust-1.84-all
+    - cargo-1.84
+    - cargo-1.84-doc
+  visiblename: rustc-1.84
+  version: 1.84.1+dfsg0ubuntu1
+  origversion: 1.84.1+dfsg0ubuntu1-0ubuntu1
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - devel
 - repo: ubuntu_25_10
   subrepo: questing/main
   srcname: rustc-1.85
@@ -9869,33 +9953,36 @@
   categories:
     - universe/devel
 - repo: ubuntu_26_04
-  subrepo: resolute/main
-  srcname: rustc-1.93
+  subrepo: resolute-updates/universe
+  srcname: rustc-1.97
   binnames:
-    - rustc-1.93
-    - libstd-rust-1.93
-    - libstd-rust-1.93-dev
-    - rust-1.93-gdb
-    - rust-1.93-lldb
-    - rust-1.93-doc
-    - rust-1.93-src
-    - rust-1.93-clippy
-    - rust-1.93-miri
-    - rustfmt-1.93
-    - rust-1.93-all
-    - cargo-1.93
-    - cargo-1.93-doc
-  visiblename: rustc-1.93
-  version: 1.93.1
-  origversion: 1.93.1+dfsg-0ubuntu6
-  status: legacy
+    - rustc-1.97
+    - libstd-rust-1.97
+    - libstd-rust-1.97-dev
+    - libstd-rust-1.97-dev-wasm32
+    - rust-1.97-gdb
+    - rust-1.97-lldb
+    - rust-1.97-llvm
+    - rust-1.97-doc
+    - rust-1.97-src
+    - rust-1.97-clippy
+    - rust-1.97-miri
+    - rustfmt-1.97
+    - rust-1.97-analyzer
+    - rust-1.97-all
+    - cargo-1.97
+    - cargo-1.97-doc
+  visiblename: rustc-1.97
+  version: 1.97.1~26.04
+  origversion: 1.97.1+dfsg~26.04-0ubuntu1~26.04.1
+  status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - debian@fabian.gruenbichler.email
     - infinity0@debian.org
     - sylvestre@debian.org
   categories:
-    - devel
+    - universe/devel
 - repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: rustc-1.91
@@ -9950,50 +10037,34 @@
     - sylvestre@debian.org
   categories:
     - universe/devel
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.99.0
-  origversion: 1.99.0_1
-  status: outdated
-  summary: Safe, concurrent, practical systems language
-  maintainers:
-    - gottox@voidlinux.org
-  licenses:
-    - Apache-2.0 OR MIT
 - repo: ubuntu_26_04
-  subrepo: resolute-updates/universe
-  srcname: rustc-1.97
+  subrepo: resolute/main
+  srcname: rustc-1.93
   binnames:
-    - rustc-1.97
-    - libstd-rust-1.97
-    - libstd-rust-1.97-dev
-    - libstd-rust-1.97-dev-wasm32
-    - rust-1.97-gdb
-    - rust-1.97-lldb
-    - rust-1.97-llvm
-    - rust-1.97-doc
-    - rust-1.97-src
-    - rust-1.97-clippy
-    - rust-1.97-miri
-    - rustfmt-1.97
-    - rust-1.97-analyzer
-    - rust-1.97-all
-    - cargo-1.97
-    - cargo-1.97-doc
-  visiblename: rustc-1.97
-  version: 1.97.1~26.04
-  origversion: 1.97.1+dfsg~26.04-0ubuntu1~26.04.1
-  status: outdated
+    - rustc-1.93
+    - libstd-rust-1.93
+    - libstd-rust-1.93-dev
+    - rust-1.93-gdb
+    - rust-1.93-lldb
+    - rust-1.93-doc
+    - rust-1.93-src
+    - rust-1.93-clippy
+    - rust-1.93-miri
+    - rustfmt-1.93
+    - rust-1.93-all
+    - cargo-1.93
+    - cargo-1.93-doc
+  visiblename: rustc-1.93
+  version: 1.93.1
+  origversion: 1.93.1+dfsg-0ubuntu6
+  status: legacy
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - debian@fabian.gruenbichler.email
     - infinity0@debian.org
     - sylvestre@debian.org
   categories:
-    - universe/devel
+    - devel
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: rustc-1.95
@@ -10202,6 +10273,19 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.99.0
+  origversion: 1.99.0_1
+  status: outdated
+  summary: Safe, concurrent, practical systems language
+  maintainers:
+    - gottox@voidlinux.org
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: rust
   binname: rust-doc
   visiblename: rust-doc
   version: 1.99.0
@@ -10251,9 +10335,9 @@
 - repo: wikidata
   srcname: Q575650
   visiblename: Rust
-  version: 1.100.0
+  version: 1.100.1
   origversion: null
-  status: outdated
+  status: newest
   summary: memory-safe programming language without garbage collection
   licenses:
     - Apache License 2.0
@@ -10276,15 +10360,6 @@
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.66.1
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
   version: 1.56.1
   origversion: null
   status: legacy
@@ -10294,7 +10369,7 @@
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.64.0
+  version: 1.75.0
   origversion: null
   status: legacy
   summary: Compiler for the Rust programming language
@@ -10303,73 +10378,19 @@
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.61.0
+  version: 1.69.0
   origversion: null
   status: legacy
   summary: Compiler for the Rust programming language
   vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.72.1
+- repo: haikuports_master
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.79.0
   origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.67.1
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.70.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.78.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.60.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.80.1
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.54.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
+  status: outdated
+  categories:
+    - dev-lang
   vulnerable: true
 - repo: gnuguix
   srcname: rust
@@ -10425,23 +10446,75 @@
   status: legacy
   summary: Compiler for the Rust programming language
   vulnerable: true
-- repo: gnuguix
+- repo: adelie_current
+  subrepo: user
   srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.75.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
+  binname: cargo
+  visiblename: cargo
+  version: 1.80.0
+  origversion: 1.80.0-r0
+  status: outdated
+  summary: The Rust package manager
+  maintainers:
+    - samuel@sholland.org
+  licenses:
+    - (Apache-2.0 OR MIT) AND (NCSA OR MIT) AND BSD-2-Clause AND BSD-3-Clause
   vulnerable: true
-- repo: gnuguix
+- repo: adelie_current
+  subrepo: user
   srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.69.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
+  binname: cargo-bash-completion
+  visiblename: cargo-bash-completion
+  version: 1.80.0
+  origversion: 1.80.0-r0
+  status: outdated
+  summary: Bash completion for cargo
+  maintainers:
+    - samuel@sholland.org
+  licenses:
+    - Apache-2.0 OR MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: rust
+  binname: rust-dbg
+  visiblename: rust-dbg
+  version: 1.71.1
+  origversion: 1.71.1-r0
+  status: outdated
+  summary: Rust Programming Language toolchain (debug symbols)
+  maintainers:
+    - me@panekj.dev
+  licenses:
+    - Apache-2.0 AND MIT
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: rust
+  binname: cargo-clippy
+  visiblename: cargo-clippy
+  version: 1.80.0
+  origversion: 1.80.0-r0
+  status: outdated
+  summary: A collection of Rust lints (cargo plugin)
+  maintainers:
+    - samuel@sholland.org
+  licenses:
+    - (Apache-2.0 OR MIT) AND (NCSA OR MIT) AND BSD-2-Clause AND BSD-3-Clause
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: rust
+  binname: cargo-doc
+  visiblename: cargo-doc
+  version: 1.80.0
+  origversion: 1.80.0-r0
+  status: outdated
+  summary: The Rust package manager (documentation)
+  maintainers:
+    - samuel@sholland.org
+  licenses:
+    - Apache-2.0 OR MIT
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -10484,62 +10557,6 @@
     - samuel@sholland.org
   licenses:
     - (Apache-2.0 OR MIT) AND (NCSA OR MIT) AND BSD-2-Clause AND BSD-3-Clause
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: rust
-  binname: cargo
-  visiblename: cargo
-  version: 1.80.0
-  origversion: 1.80.0-r0
-  status: outdated
-  summary: The Rust package manager
-  maintainers:
-    - samuel@sholland.org
-  licenses:
-    - (Apache-2.0 OR MIT) AND (NCSA OR MIT) AND BSD-2-Clause AND BSD-3-Clause
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: rust
-  binname: cargo-bash-completion
-  visiblename: cargo-bash-completion
-  version: 1.80.0
-  origversion: 1.80.0-r0
-  status: outdated
-  summary: Bash completion for cargo
-  maintainers:
-    - samuel@sholland.org
-  licenses:
-    - Apache-2.0 OR MIT
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: rust
-  binname: cargo-clippy
-  visiblename: cargo-clippy
-  version: 1.80.0
-  origversion: 1.80.0-r0
-  status: outdated
-  summary: A collection of Rust lints (cargo plugin)
-  maintainers:
-    - samuel@sholland.org
-  licenses:
-    - (Apache-2.0 OR MIT) AND (NCSA OR MIT) AND BSD-2-Clause AND BSD-3-Clause
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: rust
-  binname: cargo-doc
-  visiblename: cargo-doc
-  version: 1.80.0
-  origversion: 1.80.0-r0
-  status: outdated
-  summary: The Rust package manager (documentation)
-  maintainers:
-    - samuel@sholland.org
-  licenses:
-    - Apache-2.0 OR MIT
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -10698,216 +10715,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-clippy
-  visiblename: rust-clippy
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: Lints to catch common mistakes and improve your Rust code
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-wasm
-  visiblename: rust-wasm
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: WebAssembly targets for rust
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: The Rust Programming Language
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-lldb
-  visiblename: rust-lldb
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: LLDB pretty printers for Rust
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-doc
-  visiblename: rust-doc
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: The Rust Programming Language (documentation)
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-dbg
-  visiblename: rust-dbg
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: The Rust Programming Language (debug symbols)
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-stdlib
-  visiblename: rust-stdlib
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: Standard library for Rust (static rlibs)
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: cargo-zsh-completion
-  visiblename: cargo-zsh-completion
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: ZSH completions for cargo
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: cargo
-  visiblename: cargo
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: The Rust package manager
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 MIT UNLICENSE
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: cargo-doc
-  visiblename: cargo-doc
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: The Rust package manager (documentation)
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-gdb
-  visiblename: rust-gdb
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: GDB pretty printers for Rust
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-analysis
-  visiblename: rust-analysis
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: Compiler analysis data for the Rust standard library
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rustfmt
-  visiblename: rustfmt
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: Rust Code Formatter
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: rust-src
-  visiblename: rust-src
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: The Rust Programming Language (source code)
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 AND MIT OFL-1.1 GPL-3.0-or-later GPL-3.0-with-GCC-exception CC-BY-SA-3.0 LGPL-3.0
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: rust
-  binname: cargo-bash-completions
-  visiblename: cargo-bash-completions
-  version: 1.64.0
-  origversion: 1.64.0-r2
-  status: outdated
-  summary: Bash completions for cargo
-  maintainers:
-    - oss@cogitri.dev
-  licenses:
-    - Apache-2.0 MIT
-  vulnerable: true
 - repo: alpine_3_18
   subrepo: community
   srcname: rust
@@ -10987,20 +10794,6 @@
   origversion: 1.71.1-r0
   status: outdated
   summary: Lints to catch common mistakes and improve your Rust code
-  maintainers:
-    - me@panekj.dev
-  licenses:
-    - Apache-2.0 AND MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: rust
-  binname: rust-dbg
-  visiblename: rust-dbg
-  version: 1.71.1
-  origversion: 1.71.1-r0
-  status: outdated
-  summary: Rust Programming Language toolchain (debug symbols)
   maintainers:
     - me@panekj.dev
   licenses:
@@ -11089,62 +10882,6 @@
     - me@panekj.dev
   licenses:
     - Apache-2.0
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: rust
-  binname: cargo
-  visiblename: cargo
-  version: 1.76.0
-  origversion: 1.76.0-r0
-  status: outdated
-  summary: The Rust package manager
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - Apache-2.0 MIT UNLICENSE
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: rust
-  binname: cargo-bash-completions
-  visiblename: cargo-bash-completions
-  version: 1.76.0
-  origversion: 1.76.0-r0
-  status: outdated
-  summary: Bash completions for cargo
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - Apache-2.0 MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: rust
-  binname: cargo-doc
-  visiblename: cargo-doc
-  version: 1.76.0
-  origversion: 1.76.0-r0
-  status: outdated
-  summary: The Rust package manager (documentation)
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - Apache-2.0 MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: rust
-  binname: cargo-zsh-completion
-  visiblename: cargo-zsh-completion
-  version: 1.76.0
-  origversion: 1.76.0-r0
-  status: outdated
-  summary: ZSH completions for cargo
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - Apache-2.0 MIT
   vulnerable: true
 - repo: alpine_3_19
   subrepo: main
@@ -11271,6 +11008,62 @@
     - alpine@ptrcnull.me
   licenses:
     - Apache-2.0
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: rust
+  binname: cargo
+  visiblename: cargo
+  version: 1.76.0
+  origversion: 1.76.0-r0
+  status: outdated
+  summary: The Rust package manager
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - Apache-2.0 MIT UNLICENSE
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: rust
+  binname: cargo-bash-completions
+  visiblename: cargo-bash-completions
+  version: 1.76.0
+  origversion: 1.76.0-r0
+  status: outdated
+  summary: Bash completions for cargo
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - Apache-2.0 MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: rust
+  binname: cargo-doc
+  visiblename: cargo-doc
+  version: 1.76.0
+  origversion: 1.76.0-r0
+  status: outdated
+  summary: The Rust package manager (documentation)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - Apache-2.0 MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: rust
+  binname: cargo-zsh-completion
+  visiblename: cargo-zsh-completion
+  version: 1.76.0
+  origversion: 1.76.0-r0
+  status: outdated
+  summary: ZSH completions for cargo
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - Apache-2.0 MIT
   vulnerable: true
 - repo: alpine_3_20
   subrepo: main
@@ -11816,6 +11609,15 @@
     - Apache
     - MIT
   vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.70.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
 - repo: centos_8
   subrepo: AppStream
   srcname: rust
@@ -12086,6 +11888,15 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.78.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: rustc
@@ -12264,6 +12075,44 @@
   categories:
     - misc
   vulnerable: true
+- repo: liguros_stable
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.80.1
+  origversion: null
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: rustc-mozilla
+  binnames:
+    - rustc-mozilla
+    - libstd-rust-mozilla-1.63
+    - libstd-rust-mozilla-dev
+    - libstd-rust-mozilla-dev-windows
+    - rust-mozilla-gdb
+    - rust-mozilla-lldb
+    - rust-mozilla-doc
+    - rust-mozilla-src
+  visiblename: rustc-mozilla
+  version: 1.63.0
+  origversion: 1.63.0+dfsg1-2~deb11u1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - misc
+  vulnerable: true
 - repo: debian_13
   subrepo: trixie/main
   srcname: rustc
@@ -12296,211 +12145,10 @@
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.79.0
+  version: 1.60.0
   origversion: null
   status: legacy
   summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: deepin_25
-  subrepo: main
-  srcname: rustc
-  binnames:
-    - rustc
-    - libstd-rust-1.76
-    - libstd-rust-dev
-    - rust-gdb
-    - rust-lldb
-    - rust-doc
-    - rust-src
-    - rust-clippy
-    - rustfmt
-    - rust-all
-    - cargo
-    - cargo-doc
-  visiblename: rustc
-  version: 1.76.0+dfsg0ubuntu1
-  origversion: 1.76.0+dfsg0ubuntu1-0ubuntu1deepin0+rb1
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: rust
-  binnames:
-    - rust
-    - rust-std-static
-    - rust-debugger-common
-    - rust-gdb
-    - rust-lldb
-    - rust-doc
-    - cargo
-    - rustfmt
-    - rust-analyzer
-    - clippy
-    - rust-src
-    - rust-toolset
-    - rust-debuginfo
-    - rust-debugsource
-  visiblename: rust
-  version: 1.75.0
-  origversion: 1.75.0-1.el9
-  status: outdated
-  summary: The Rust Programming Language
-  licenses:
-    - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-DFS-2016)
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.65.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: deepin_23
-  subrepo: main
-  srcname: rustc
-  binnames:
-    - rustc
-    - libstd-rust-1.76
-    - libstd-rust-dev
-    - rust-gdb
-    - rust-lldb
-    - rust-doc
-    - rust-src
-    - rust-clippy
-    - rustfmt
-    - rust-all
-    - cargo
-    - cargo-doc
-  visiblename: rustc
-  version: 1.76.0+dfsg0ubuntu1
-  origversion: 1.76.0+dfsg0ubuntu1-0ubuntu1deepin0+rb1
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: deepin_23
-  subrepo: main
-  srcname: rustc-1.81
-  binnames:
-    - rustc-1.81
-    - libstd-rust-1.81
-    - libstd-rust-1.81-dev
-    - rust-1.81-gdb
-    - rust-1.81-lldb
-    - rust-1.81-doc
-    - rust-1.81-src
-    - rust-1.81-clippy
-    - rustfmt-1.81
-    - rust-1.81-all
-    - cargo-1.81
-    - cargo-1.81-doc
-  visiblename: rustc-1.81
-  version: 1.81.0+dfsg0ubuntu1
-  origversion: 1.81.0+dfsg0ubuntu1-0ubuntu1deepin1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.73.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: deepin_25
-  subrepo: main
-  srcname: rustc-1.81
-  binnames:
-    - rustc-1.81
-    - libstd-rust-1.81
-    - libstd-rust-1.81-dev
-    - rust-1.81-gdb
-    - rust-1.81-lldb
-    - rust-1.81-doc
-    - rust-1.81-src
-    - rust-1.81-clippy
-    - rustfmt-1.81
-    - rust-1.81-all
-    - cargo-1.81
-    - cargo-1.81-doc
-  visiblename: rustc-1.81
-  version: 1.81.0+dfsg0ubuntu1
-  origversion: 1.81.0+dfsg0ubuntu1-0ubuntu1deepin1
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: rustc
-  binnames:
-    - rustc
-    - libstd-rust-1.48
-    - libstd-rust-dev
-    - libstd-rust-dev-windows
-    - libstd-rust-dev-wasm32
-    - rust-gdb
-    - rust-lldb
-    - rust-doc
-    - rust-src
-  visiblename: rustc
-  version: 1.48.0
-  origversion: 1.48.0+dfsg1-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - rust
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: rustc-mozilla
-  binnames:
-    - rustc-mozilla
-    - libstd-rust-mozilla-1.63
-    - libstd-rust-mozilla-dev
-    - libstd-rust-mozilla-dev-windows
-    - rust-mozilla-gdb
-    - rust-mozilla-lldb
-    - rust-mozilla-doc
-    - rust-mozilla-src
-  visiblename: rustc-mozilla
-  version: 1.63.0
-  origversion: 1.63.0+dfsg1-2~deb11u1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - misc
   vulnerable: true
 - repo: devuan_4_0
   subrepo: chimaera/main
@@ -12529,6 +12177,187 @@
     - sylvestre@debian.org
   categories:
     - misc
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: rust
+  binnames:
+    - rust
+    - rust-std-static
+    - rust-std-static-wasm32-unknown-unknown
+    - rust-std-static-wasm32-wasi
+    - rust-debugger-common
+    - rust-gdb
+    - rust-lldb
+    - rust-doc
+    - cargo
+    - cargo-doc
+    - rustfmt
+    - rls
+    - clippy
+    - rust-src
+    - rust-analysis
+    - rust-debuginfo
+    - rust-debugsource
+  visiblename: rust
+  version: 1.58.1
+  origversion: 1.58.1-1.el9
+  status: legacy
+  summary: The Rust Programming Language
+  licenses:
+    - (ASL 2.0 or MIT) and (BSD and MIT)
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: deepin_23
+  subrepo: main
+  srcname: rustc
+  binnames:
+    - rustc
+    - libstd-rust-1.76
+    - libstd-rust-dev
+    - rust-gdb
+    - rust-lldb
+    - rust-doc
+    - rust-src
+    - rust-clippy
+    - rustfmt
+    - rust-all
+    - cargo
+    - cargo-doc
+  visiblename: rustc
+  version: 1.76.0+dfsg0ubuntu1
+  origversion: 1.76.0+dfsg0ubuntu1-0ubuntu1deepin0+rb1
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: deepin_23
+  subrepo: main
+  srcname: rustc-1.81
+  binnames:
+    - rustc-1.81
+    - libstd-rust-1.81
+    - libstd-rust-1.81-dev
+    - rust-1.81-gdb
+    - rust-1.81-lldb
+    - rust-1.81-doc
+    - rust-1.81-src
+    - rust-1.81-clippy
+    - rustfmt-1.81
+    - rust-1.81-all
+    - cargo-1.81
+    - cargo-1.81-doc
+  visiblename: rustc-1.81
+  version: 1.81.0+dfsg0ubuntu1
+  origversion: 1.81.0+dfsg0ubuntu1-0ubuntu1deepin1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: deepin_25
+  subrepo: main
+  srcname: rustc
+  binnames:
+    - rustc
+    - libstd-rust-1.76
+    - libstd-rust-dev
+    - rust-gdb
+    - rust-lldb
+    - rust-doc
+    - rust-src
+    - rust-clippy
+    - rustfmt
+    - rust-all
+    - cargo
+    - cargo-doc
+  visiblename: rustc
+  version: 1.76.0+dfsg0ubuntu1
+  origversion: 1.76.0+dfsg0ubuntu1-0ubuntu1deepin0+rb1
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  vulnerable: true
+- repo: deepin_25
+  subrepo: main
+  srcname: rustc-1.81
+  binnames:
+    - rustc-1.81
+    - libstd-rust-1.81
+    - libstd-rust-1.81-dev
+    - rust-1.81-gdb
+    - rust-1.81-lldb
+    - rust-1.81-doc
+    - rust-1.81-src
+    - rust-1.81-clippy
+    - rustfmt-1.81
+    - rust-1.81-all
+    - cargo-1.81
+    - cargo-1.81-doc
+  visiblename: rustc-1.81
+  version: 1.81.0+dfsg0ubuntu1
+  origversion: 1.81.0+dfsg0ubuntu1-0ubuntu1deepin1
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.64.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.66.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: rustc
+  binnames:
+    - rustc
+    - libstd-rust-1.48
+    - libstd-rust-dev
+    - libstd-rust-dev-windows
+    - libstd-rust-dev-wasm32
+    - rust-gdb
+    - rust-lldb
+    - rust-doc
+    - rust-src
+  visiblename: rustc
+  version: 1.48.0
+  origversion: 1.48.0+dfsg1-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - rust
   vulnerable: true
 - repo: epel_7
   srcname: rust
@@ -12799,47 +12628,7 @@
     - Unspecified
   vulnerable: true
 - repo: eurolinux_9
-  subrepo: baseos
-  srcname: rust
-  binnames:
-    - rust
-    - rust-std-static
-    - rust-std-static-wasm32-unknown-unknown
-    - rust-std-static-wasm32-wasi
-    - rust-debugger-common
-    - rust-gdb
-    - rust-lldb
-    - rust-doc
-    - cargo
-    - cargo-doc
-    - rustfmt
-    - rls
-    - clippy
-    - rust-src
-    - rust-analysis
-    - rust-debuginfo
-    - rust-debugsource
-  visiblename: rust
-  version: 1.58.1
-  origversion: 1.58.1-1.el9
-  status: legacy
-  summary: The Rust Programming Language
-  licenses:
-    - (ASL 2.0 or MIT) and (BSD and MIT)
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.74.1
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: fedora_39
-  subrepo: release
+  subrepo: appstream
   srcname: rust
   binnames:
     - rust
@@ -12853,12 +12642,13 @@
     - rust-analyzer
     - clippy
     - rust-src
+    - rust-toolset
     - rust-debuginfo
     - rust-debugsource
   visiblename: rust
-  version: 1.72.1
-  origversion: 1.72.1-1.fc39
-  status: legacy
+  version: 1.75.0
+  origversion: 1.75.0-1.el9
+  status: outdated
   summary: The Rust Programming Language
   licenses:
     - (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-DFS-2016)
@@ -12896,6 +12686,96 @@
   srcname: rust
   binname: rust
   visiblename: rust
+  version: 1.61.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.80.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.54.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.72.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.67.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.76.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.77.2
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.73.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.65.0
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.74.1
+  origversion: null
+  status: legacy
+  summary: Compiler for the Rust programming language
+  vulnerable: true
+- repo: gnuguix
+  srcname: rust
+  binname: rust
+  visiblename: rust
   version: 1.62.1
   origversion: null
   status: legacy
@@ -12923,43 +12803,10 @@
   srcname: rust
   binname: rust
   visiblename: rust
-  version: 1.76.0
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: gnuguix
-  srcname: rust
-  binname: rust
-  visiblename: rust
-  version: 1.77.2
-  origversion: null
-  status: legacy
-  summary: Compiler for the Rust programming language
-  vulnerable: true
-- repo: haikuports_master
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
   version: 1.79.0
   origversion: null
-  status: outdated
-  categories:
-    - dev-lang
-  vulnerable: true
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.80.1
-  origversion: null
   status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
+  summary: Compiler for the Rust programming language
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-lang/rust
@@ -12975,21 +12822,6 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
-  vulnerable: true
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.75.0
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-lang/rust
@@ -13009,7 +12841,7 @@
 - repo: liguros_stable
   srcname: sys-devel/rust-std
   visiblename: sys-devel/rust-std
-  version: 1.77.1
+  version: 1.75.0
   origversion: null
   status: legacy
   summary: Rust standard library, standalone (for crossdev)
@@ -13020,36 +12852,6 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
-  vulnerable: true
-- repo: liguros_stable
-  srcname: sys-devel/rust-std
-  visiblename: sys-devel/rust-std
-  version: 1.74.1
-  origversion: null
-  status: legacy
-  summary: Rust standard library, standalone (for crossdev)
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
-  categories:
-    - sys-devel
-  vulnerable: true
-- repo: liguros_stable
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: 1.77.1
-  origversion: 1.77.1-r101
-  status: legacy
-  summary: Systems programming language from Mozilla
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-lang/rust
@@ -13069,7 +12871,7 @@
 - repo: liguros_stable
   srcname: sys-devel/rust-std
   visiblename: sys-devel/rust-std
-  version: 1.79.0
+  version: 1.74.1
   origversion: null
   status: legacy
   summary: Rust standard library, standalone (for crossdev)
@@ -13080,21 +12882,6 @@
     - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
   categories:
     - sys-devel
-  vulnerable: true
-- repo: liguros_stable
-  srcname: dev-lang/rust
-  visiblename: dev-lang/rust
-  version: 1.79.0
-  origversion: 1.79.0-r101
-  status: legacy
-  summary: Systems programming language from Mozilla
-  maintainers:
-    - rust@gentoo.org
-    - navi@vlhl.dev
-  licenses:
-    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
-  categories:
-    - dev-lang
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-lang/rust
@@ -13125,6 +12912,66 @@
     - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
   categories:
     - dev-lang
+  vulnerable: true
+- repo: liguros_stable
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.79.0
+  origversion: 1.79.0-r101
+  status: legacy
+  summary: Systems programming language from Mozilla
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+  vulnerable: true
+- repo: liguros_stable
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.79.0
+  origversion: null
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
+  vulnerable: true
+- repo: liguros_stable
+  srcname: dev-lang/rust
+  visiblename: dev-lang/rust
+  version: 1.77.1
+  origversion: 1.77.1-r101
+  status: legacy
+  summary: Systems programming language from Mozilla
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD BSD-1 BSD-2 BSD-4'
+  categories:
+    - dev-lang
+  vulnerable: true
+- repo: liguros_stable
+  srcname: sys-devel/rust-std
+  visiblename: sys-devel/rust-std
+  version: 1.77.1
+  origversion: null
+  status: legacy
+  summary: Rust standard library, standalone (for crossdev)
+  maintainers:
+    - rust@gentoo.org
+    - navi@vlhl.dev
+  licenses:
+    - '|| ( MIT Apache-2.0 ) BSD-1 BSD-2 BSD-4'
+  categories:
+    - sys-devel
   vulnerable: true
 - repo: macports
   srcname: lang/rust-bootstrap
@@ -13564,10 +13411,10 @@
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: main/oss
-  srcname: rust1.60
-  visiblename: rust1.60
-  version: 1.60.0
-  origversion: 1.60.0-150300.7.6.1
+  srcname: rust1.67
+  visiblename: rust1.67
+  version: 1.67.1
+  origversion: 1.67.1-150400.9.6.1
   status: legacy
   summary: A systems programming language
   licenses:
@@ -13707,6 +13554,19 @@
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: main/oss
+  srcname: rust1.60
+  visiblename: rust1.60
+  version: 1.60.0
+  origversion: 1.60.0-150300.7.6.1
+  status: legacy
+  summary: A systems programming language
+  licenses:
+    - Apache-2.0 OR MIT
+  categories:
+    - Development/Languages/Rust
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
   srcname: rust1.61
   visiblename: rust1.61
   version: 1.61.0
@@ -13783,18 +13643,15 @@
   categories:
     - Development/Languages/Rust
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: rust1.67
-  visiblename: rust1.67
-  version: 1.67.1
-  origversion: 1.67.1-150400.9.6.1
-  status: legacy
-  summary: A systems programming language
-  licenses:
-    - Apache-2.0 OR MIT
-  categories:
-    - Development/Languages/Rust
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: rust
+  visiblename: rust
+  version: 1.58.1
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: main/oss
@@ -14068,16 +13925,6 @@
     - Apache-2.0 OR MIT
   categories:
     - Development/Languages/Rust
-  vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: rust
-  visiblename: rust
-  version: 1.58.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -14991,6 +14838,57 @@
   maintainers:
     - volkerdi@slackware.com
   vulnerable: true
+- repo: slitaz_i486
+  srcname: rust
+  binname: rust
+  visiblename: rust
+  version: 1.76.0
+  origversion: null
+  status: outdated
+  summary: The Rust programming language.
+  maintainers:
+    - al.bobylev@gmail.com
+  licenses:
+    - MIT
+    - Apache
+    - BSD
+  categories:
+    - development
+  vulnerable: true
+- repo: slitaz_i486
+  srcname: rust
+  binname: rust-cargo
+  visiblename: rust-cargo
+  version: 1.76.0
+  origversion: null
+  status: outdated
+  summary: The Rust programming language.
+  maintainers:
+    - al.bobylev@gmail.com
+  licenses:
+    - MIT
+    - Apache
+    - BSD
+  categories:
+    - development
+  vulnerable: true
+- repo: slitaz_i486
+  srcname: rust
+  binname: rust-doc
+  visiblename: rust-doc
+  version: 1.76.0
+  origversion: null
+  status: outdated
+  summary: The Rust programming language.
+  maintainers:
+    - al.bobylev@gmail.com
+  licenses:
+    - MIT
+    - Apache
+    - BSD
+  categories:
+    - development
+  vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty-updates/universe
   srcname: rustc
@@ -15059,6 +14957,31 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_18_04
+  subrepo: bionic-updates/universe
+  srcname: rustc
+  binnames:
+    - rustc
+    - libstd-rust-1.65
+    - libstd-rust-dev
+    - rust-gdb
+    - rust-lldb
+    - rust-doc
+    - rust-src
+    - rust-clippy
+    - rustfmt
+    - rust-all
+  visiblename: rustc
+  version: 1.65.0+dfsg0ubuntu1~llvm2
+  origversion: 1.65.0+dfsg0ubuntu1~llvm2-0ubuntu0.18.04
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: rustc
   binnames:
@@ -15083,24 +15006,22 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic-updates/universe
+- repo: ubuntu_20_04
+  subrepo: focal/universe
   srcname: rustc
   binnames:
     - rustc
-    - libstd-rust-1.65
+    - libstd-rust-1.41
     - libstd-rust-dev
+    - libstd-rust-dev-wasm32-cross
     - rust-gdb
     - rust-lldb
     - rust-doc
     - rust-src
-    - rust-clippy
-    - rustfmt
-    - rust-all
   visiblename: rustc
-  version: 1.65.0+dfsg0ubuntu1~llvm2
-  origversion: 1.65.0+dfsg0ubuntu1~llvm2-0ubuntu0.18.04
-  status: outdated
+  version: 1.41.0+llvm
+  origversion: 1.41.0+dfsg1+llvm-0ubuntu2
+  status: legacy
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - infinity0@debian.org
@@ -15275,29 +15196,6 @@
     - sylvestre@debian.org
   categories:
     - universe/devel
-  vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: rustc
-  binnames:
-    - rustc
-    - libstd-rust-1.41
-    - libstd-rust-dev
-    - libstd-rust-dev-wasm32-cross
-    - rust-gdb
-    - rust-lldb
-    - rust-doc
-    - rust-src
-  visiblename: rustc
-  version: 1.41.0+llvm
-  origversion: 1.41.0+dfsg1+llvm-0ubuntu2
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - universe/misc
   vulnerable: true
 - repo: ubuntu_22_04
   subrepo: jammy/main
