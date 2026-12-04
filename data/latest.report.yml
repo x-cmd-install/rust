@@ -2,38 +2,38 @@ about:
   description: "Empowering everyone to build reliable and efficient software."
   license: Apache-2.0
   homepage: https://www.rust-lang.org
-  head: 5989b83
+  head: 131d621
   archived: false
   latestVersion: "1.100.1"
   latestRelease: "1.100.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-03T23:54:34Z
+  collectedAt: 2026-12-04T13:03:17Z
 timeline:
   created: 2010-06-16
-  lastCommit: 2026-12-03
+  lastCommit: 2026-12-04
   lastVersion: 2026-11-27
   lastRelease: 2026-11-27
   lastPrerelease: 
 popularity:
-  star: 122590
+  star: 122635
   watcher: 1577
-  fork: 16630
+  fork: 16637
   release: 159
-  contributor: 7048
-  pullRequest: 101440
-  issue: 64914
+  contributor: 7049
+  pullRequest: 101464
+  issue: 64921
 language:
-  Rust: 153119964
+  Rust: 153340936
   HTML: 10462985
-  Shell: 1270121
-  C: 1231402
+  Shell: 1270696
+  C: 1248170
   JavaScript: 815910
-  Python: 620134
+  Python: 629301
   PowerShell: 411753
   TypeScript: 280499
   C++: 216486
   CSS: 139542
-  Dockerfile: 129220
+  Dockerfile: 129698
   Assembly: 70788
   Roff: 12770
   Linker Script: 9414
@@ -48,74 +48,74 @@ language:
   RPC: 863
   LLVM: 144
   Perl: 20
-totalBytes: 168814189
+totalBytes: 169062149
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 2
     mergedPR: 651
-    openPR: 340
-    closedIssue: 92
-    openIssue: 255
-    commit: 2558
+    openPR: 336
+    closedIssue: 93
+    openIssue: 253
+    commit: 2652
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 3
-    mergedPR: 1422
-    openPR: 498
-    closedIssue: 316
-    openIssue: 528
-    commit: 5757
+    mergedPR: 1399
+    openPR: 494
+    closedIssue: 305
+    openIssue: 524
+    commit: 5856
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 4
-    mergedPR: 2256
-    openPR: 586
-    closedIssue: 481
-    openIssue: 672
-    commit: 8967
+    mergedPR: 2261
+    openPR: 585
+    closedIssue: 474
+    openIssue: 674
+    commit: 9066
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 9
     mergedPR: 4697
     openPR: 894
-    closedIssue: 1174
-    openIssue: 1109
-    commit: 18939
+    closedIssue: 1171
+    openIssue: 1110
+    commit: 19040
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 16
-    mergedPR: 8622
-    openPR: 1180
-    closedIssue: 2468
-    openIssue: 1909
-    commit: 35062
+    mergedPR: 8630
+    openPR: 1179
+    closedIssue: 2466
+    openIssue: 1908
+    commit: 35163
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 27
-    mergedPR: 16671
+    mergedPR: 16674
     openPR: 1411
-    closedIssue: 5595
-    openIssue: 3632
-    commit: 68894
+    closedIssue: 5589
+    openIssue: 3634
+    commit: 68910
 total:
   release: 159
-  mergedPR: 76616
+  mergedPR: 76636
   openPR: 1499
-  closedIssue: 53758
-  openIssue: 11156
-  commit: 350720
+  closedIssue: 53763
+  openIssue: 11158
+  commit: 350823
 ---
 path: /home/runner/.x-repo/github.com/rust-lang/rust
-collectedAt: 2026-12-04T00:02:31Z
+collectedAt: 2026-12-04T13:08:00Z
 loc:
   Rust:
-    code: 3044221
-    comments: 349999
-    blanks: 420157
-    files: 40072
+    code: 3049013
+    comments: 350021
+    blanks: 420119
+    files: 40079
   Json:
-    code: 361941
+    code: 384565
     comments: 0
     blanks: 2
     files: 70
@@ -130,9 +130,9 @@ loc:
     blanks: 73
     files: 9
   Yaml:
-    code: 39012
-    comments: 496
-    blanks: 2445
+    code: 40084
+    comments: 518
+    blanks: 2519
     files: 18
   JavaScript:
     code: 19302
@@ -140,35 +140,35 @@ loc:
     blanks: 824
     files: 166
   Sh:
-    code: 17248
+    code: 17265
     comments: 1590
-    blanks: 1366
+    blanks: 1369
     files: 150
   Toml:
-    code: 11720
+    code: 11734
     comments: 2292
-    blanks: 2128
-    files: 640
+    blanks: 2131
+    files: 641
   Python:
     code: 10251
     comments: 1172
     blanks: 2321
     files: 45
   CHeader:
-    code: 9635
-    comments: 11794
-    blanks: 4624
-    files: 9
+    code: 10047
+    comments: 11840
+    blanks: 4753
+    files: 11
   TypeScript:
     code: 7071
     comments: 793
     blanks: 904
     files: 30
   RPMSpecfile:
-    code: 6520
+    code: 6999
     comments: 0
-    blanks: 1480
-    files: 2
+    blanks: 1537
+    files: 4
   Css:
     code: 4455
     comments: 409
@@ -190,9 +190,9 @@ loc:
     blanks: 335
     files: 33
   Dockerfile:
-    code: 3193
+    code: 3203
     comments: 231
-    blanks: 657
+    blanks: 661
     files: 107
   Zsh:
     code: 3052
@@ -301,19 +301,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 105180
+    comments: 105183
     blanks: 34598
     files: 1478
   Text:
     code: 0
-    comments: 17624
+    comments: 18176
     blanks: 658
-    files: 212
+    files: 213
 total:
-  code: 4055798
-  comments: 778793
-  blanks: 545878
-  files: 43463
+  code: 4085218
+  comments: 779516
+  blanks: 546133
+  files: 43476
 ---
 date: "2026-11-09"
 repo:
@@ -406,4 +406,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 30 are checked with a SAST tool'
 ---
-{"id":460993504,"author":{"login":"rustbot","id":47979223,"node_id":"MDQ6VXNlcjQ3OTc5MjIz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAAsO6M4bejPg","tag_name":"1.100.1","target_commitish":"main","name":"Rust 1.100.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-27T19:31:34Z","updated_at":"2026-11-27T19:31:41Z","published_at":"2026-11-27T19:31:41Z","assets":[],"body":"<a id=\"1.100.1\"></a>\n\n- [library: fix regression where some types were not inferred as having `Iterator` impls](https://github.com/rust-lang/rust/issues/166229)\n  - This backports a change to the unstable `const` version of `Iterator`, which unintentionally caused existing code to not be seen as implementing `Iterator` when a valid implementation was present.\n","reactions":{"total_count":96,"+1":36,"-1":0,"laugh":6,"hooray":20,"confused":0,"heart":14,"rocket":15,"eyes":5}}
+{"id":460993504,"author":{"login":"rustbot","id":47979223,"node_id":"MDQ6VXNlcjQ3OTc5MjIz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAAsO6M4bejPg","tag_name":"1.100.1","target_commitish":"main","name":"Rust 1.100.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-27T19:31:34Z","updated_at":"2026-11-27T19:31:41Z","published_at":"2026-11-27T19:31:41Z","assets":[],"body":"<a id=\"1.100.1\"></a>\n\n- [library: fix regression where some types were not inferred as having `Iterator` impls](https://github.com/rust-lang/rust/issues/166229)\n  - This backports a change to the unstable `const` version of `Iterator`, which unintentionally caused existing code to not be seen as implementing `Iterator` when a valid implementation was present.\n","reactions":{"total_count":97,"+1":36,"-1":0,"laugh":7,"hooray":20,"confused":0,"heart":14,"rocket":15,"eyes":5}}
