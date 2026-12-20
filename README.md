@@ -14,11 +14,11 @@ x install rust
 
 ## Code insight
 
-Total: **4,076,706** lines of code across **40550** files in the top 5 languages.
+Total: **4,076,778** lines of code across **40554** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 3,062,759 | 353,625 | 422,908 | 40313 |
+| Rust | 3,062,809 | 353,655 | 422,923 | 40317 |
 | Json | 384,681 | 0 | 2 | 70 |
 | Html | 315,609 | 26 | 259 | 140 |
 | Xml | 158,446 | 18 | 73 | 9 |
@@ -43,45 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.100.1` (2026-11-27)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
-- **Stars**: 121,727 · **Forks**: 16,210 · **Open issues**: 65,123 · **Contributors**: 7,124
+- **Stars**: 121,811 · **Forks**: 16,221 · **Open issues**: 65,138 · **Contributors**: 7,124
 
 ## Totals (cumulative)
 
-- **Releases**: 159 · **Merged PRs**: 77068 · **Open PRs**: 1529 · **Closed issues**: 53909 · **Open issues**: 11214 · **Commits**: 352311
+- **Releases**: 159 · **Merged PRs**: 77082 · **Open PRs**: 1541 · **Closed issues**: 53918 · **Open issues**: 11220 · **Commits**: 352342
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 674 | 331 | 120 | 284 | 2449 |
-| last60d | 2026-10-20 | 2 | 1443 | 503 | 273 | 503 | 5905 |
-| 90d | 2026-09-20 | 4 | 2267 | 607 | 479 | 727 | 9146 |
-| last180d | 2026-06-22 | 9 | 4770 | 914 | 1164 | 1159 | 19276 |
-| 360d | 2025-12-24 | 15 | 8819 | 1200 | 2471 | 1937 | 35727 |
-| last720d | 2024-12-29 | 27 | 16794 | 1440 | 5583 | 3650 | 69253 |
-
-## Distribution status
-
-Reported by **1004** distros on [repology.org](https://repology.org/project/rust). **160** are ✅ on the latest upstream release, **316** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.85.0` | 🪦 legacy |
-| Debian 14 | `1.94.1` | 🪦 legacy |
-| Debian 13 | `1.85.0` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `1.91.1` | 🪦 legacy |
-| Ubuntu 24.04 LTS | `1.82.0+dfsg0ubuntu0` | 🪦 legacy |
-| Arch | `1.100.1` | ✅ latest |
-| Homebrew | `1.100.1` | ✅ latest |
-| Fedora rawhide | `1.100.1` | ✅ latest |
-| Nix unstable | `1.99.1` | ⚠️ outdated |
-| Void | `1.99.0` | ⚠️ outdated |
-| Alpine edge | `1.100.1` | ✅ latest |
-| openSUSE Tumbleweed | `1.100.1` | ✅ latest |
+| 30d | 2026-11-20 | 1 | 658 | 331 | 117 | 290 | 1748 |
+| last60d | 2026-10-21 | 2 | 1429 | 514 | 271 | 503 | 5080 |
+| 90d | 2026-09-21 | 4 | 2245 | 613 | 480 | 737 | 8419 |
+| last180d | 2026-06-23 | 9 | 4755 | 923 | 1162 | 1163 | 18746 |
+| 360d | 2025-12-25 | 15 | 8819 | 1212 | 2469 | 1944 | 35336 |
+| last720d | 2024-12-30 | 27 | 16789 | 1451 | 5584 | 3653 | 69180 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for rust lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:00:47Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T03:49:24Z._
