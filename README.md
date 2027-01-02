@@ -14,11 +14,11 @@ x install rust
 
 ## Code insight
 
-Total: **4,083,224** lines of code across **40663** files in the top 5 languages.
+Total: **4,083,230** lines of code across **40664** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 3,069,207 | 356,165 | 424,072 | 40426 |
+| Rust | 3,069,213 | 356,166 | 424,072 | 40427 |
 | Json | 384,681 | 0 | 2 | 70 |
 | Html | 315,609 | 26 | 259 | 140 |
 | Xml | 158,446 | 18 | 73 | 9 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.101.0` (2026-12-24)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 
 ## Popularity
 
-- **Stars**: 122,687 · **Forks**: 16,278 · **Open issues**: 65,295 · **Contributors**: 7,134
+- **Stars**: 122,771 · **Forks**: 16,287 · **Open issues**: 65,299 · **Contributors**: 7,136
 
 ## Totals (cumulative)
 
-- **Releases**: 160 · **Merged PRs**: 77327 · **Open PRs**: 1615 · **Closed issues**: 54024 · **Open issues**: 11271 · **Commits**: 353223
+- **Releases**: 160 · **Merged PRs**: 77336 · **Open PRs**: 1622 · **Closed issues**: 54026 · **Open issues**: 11273 · **Commits**: 353241
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 573 | 349 | 96 | 309 | 1839 |
-| last60d | 2026-11-02 | 3 | 1354 | 541 | 221 | 530 | 5148 |
-| 90d | 2026-10-03 | 4 | 2141 | 673 | 467 | 775 | 8516 |
-| last180d | 2026-07-05 | 10 | 4740 | 987 | 1123 | 1237 | 18922 |
-| 360d | 2026-01-06 | 16 | 8861 | 1283 | 2452 | 2013 | 35719 |
-| last720d | 2025-01-11 | 27 | 16782 | 1524 | 5546 | 3710 | 69006 |
+| 30d | 2026-12-03 | 1 | 554 | 352 | 91 | 303 | 1857 |
+| last60d | 2026-11-03 | 3 | 1335 | 543 | 219 | 522 | 5166 |
+| 90d | 2026-10-04 | 4 | 2128 | 676 | 464 | 773 | 8534 |
+| last180d | 2026-07-06 | 9 | 4716 | 986 | 1120 | 1234 | 18940 |
+| 360d | 2026-01-07 | 16 | 8848 | 1290 | 2441 | 2014 | 35737 |
+| last720d | 2025-01-12 | 27 | 16769 | 1531 | 5540 | 3712 | 68938 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rust lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:34:23Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:00:15Z._
